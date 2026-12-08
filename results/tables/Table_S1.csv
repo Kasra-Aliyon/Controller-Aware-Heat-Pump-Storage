@@ -1,0 +1,14 @@
+Quantity,Base value,Range or assumption
+Continuous demand D,1 MW,"0.5–5 MW, linear uniform"
+Capacity ratio r,1.5,"1.1–2.0, linear uniform"
+Storage h,1.4 h,"0–8 hours of demand, linear uniform"
+Supply temperature T,120 °C,"100–130 °C, linear uniform"
+Source inlet S,60 °C,"40–70 °C, linear uniform"
+Part-load shape b,0 (fixed IHX),"0–1, linear uniform to optimized IHX endpoint"
+Minimum stable load f,0.30,"0.17–0.50 of nameplate, linear uniform"
+Effective tank diffusivity α,10⁻⁶ m²/s,"1.5 × 10⁻⁷ to 10⁻⁵ m²/s, log-uniform"
+Wall conductance multiplier u,1,"1–2, linear uniform"
+Installed HP cost c,€300/kW,"€200–400/kW, deterministic formula scenarios"
+Installed tank cost t,"1,125 EUR/m³","450–1,800 EUR/m³"
+"Real discount, service lives","5%, HP 25 yr, tank 40 yr",Fixed
+Electricity market,FI base,"FI, DE-LU, FR, NL, DK1, SE4 × 72 months each, all observations"

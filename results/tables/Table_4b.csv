@@ -1,0 +1,7 @@
+Evaluation,Seed,Tank-value decision agreement (%),"Always yes, tank (%)",Project NPV sign agreement (%),Tank decision disagreements,Project sign disagreements
+Unseen zones,11,94.1,63.5,98.2,"4,133","1,253"
+Unseen zones,23,94.0,63.5,98.3,"4,198","1,197"
+Unseen zones,47,94.4,63.5,98.4,"3,955","1,103"
+Unseen years,11,95.7,87.3,98.2,"1,008",412
+Unseen years,23,95.4,87.3,98.0,"1,072",461
+Unseen years,47,94.8,87.3,98.1,"1,208",448

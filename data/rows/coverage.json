@@ -1,0 +1,9 @@
+{
+  "controller_trajectories": 333,
+  "category_counts": {
+    "unsupported_planning_cycle_cell": 72,
+    "unsupported_replay_return_cell": 261
+  },
+  "unavailable_monthly_labels": 23976,
+  "months_per_trajectory": 72
+}

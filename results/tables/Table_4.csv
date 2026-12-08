@@ -1,0 +1,7 @@
+Evaluation,Seed,Total-saving median error (%),Break-even median error (%),Tank-only median error (%),Tank signed median bias (%),Tank share of total saving (%),Tank-error observations,Tank-value decision agreement (%),"Always yes, tank (%)",Project NPV sign agreement (%),Tank decision disagreements,Project sign disagreements
+Unseen zones,11,2.7,5.0,11.0,+1.7,24.3,"68,182",94.1,63.5,98.2,"4,133","1,253"
+Unseen zones,23,2.8,5.2,11.7,+5.2,24.3,"68,182",94.0,63.5,98.3,"4,198","1,197"
+Unseen zones,47,2.6,4.9,10.9,+2.7,24.3,"68,182",94.4,63.5,98.4,"3,955","1,103"
+Unseen years,11,3.1,5.8,10.2,+8.0,33.7,"23,213",95.7,87.3,98.2,"1,008",412
+Unseen years,23,3.2,6.0,10.4,+8.5,33.7,"23,213",95.4,87.3,98.0,"1,072",461
+Unseen years,47,3.3,6.2,10.9,+9.0,33.7,"23,213",94.8,87.3,98.1,"1,208",448

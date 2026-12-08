@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+.DS_Store
+.env
+*.token
+work/
+/*_v2*/
+/legacy_v11/

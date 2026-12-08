@@ -1,0 +1,385 @@
+Zone,Part-load shape,Storage (h),Capacity ratio,Economic mode,Selection year,Period,Total saving (EUR/year),Oversizing (EUR/year),Storage saving (EUR/year),Project NPV (EUR),Break-even tank capital (EUR),Payback (years),Payback description
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2019,"13,628","8,822","4,806","-43,609","32,790",18.7,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2020,"13,497","7,156","6,341","-45,854","31,119",18.9,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2021,"36,477","22,683","13,794","348,451","324,679",5.7,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2022,"86,798","55,143","31,656","1,211,929","967,540",2.2,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2023,"42,076","22,291","19,785","444,531","396,211",4.8,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2024,"45,666","18,438","27,228","506,140","442,079",4.4,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,2019–2024,"39,690","22,422","17,268","380,978","348,896",5.3,recovered
+DE-LU,0,4.0,1.4,Daily rolling optimizer,2023,Without 2022,"30,269","15,878","14,391","226,395","233,809",8.0,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2019,"11,520","8,822","2,698","-79,779","5,862",23.7,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2020,"11,119","7,156","3,963","-86,667",734,—,not recovered within 40 years
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2021,"31,468","22,683","8,785","262,510","260,696",6.7,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2022,"74,707","55,143","19,564","1,004,455","813,075",2.6,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2023,"36,572","22,291","14,281","350,085","325,896",5.6,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2024,"39,052","18,438","20,614","392,650","357,586",5.2,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,2019–2024,"34,073","22,422","11,651","287,534","279,327",6.4,recovered
+DE-LU,0,4.0,1.4,Neural economic estimate,2023,Without 2022,"25,946","15,878","10,068","154,255","180,101",8.9,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2019,"12,223","8,822","3,402","-78,667","14,847",23.1,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2020,"11,746","7,156","4,590","-86,854","8,752",39.8,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2021,"32,163","22,683","9,480","263,470","269,568",6.8,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2022,"77,637","55,143","22,495","1,043,776","850,507",2.6,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2023,"36,426","22,291","14,135","336,627","324,034",5.9,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2024,"37,933","18,438","19,495","362,490","343,289",5.7,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,2019–2024,"34,688","22,422","12,266","288,071","287,884",7.0,recovered
+DE-LU,0,4.5,1.4,Daily rolling optimizer,2024,Without 2022,"26,098","15,878","10,220","146,636","182,586",9.2,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2019,"11,472","8,822","2,650","-91,557","5,250",—,not recovered within 40 years
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2020,"11,132","7,156","3,976","-97,387",910,—,not recovered within 40 years
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2021,"31,640","22,683","8,958","254,511","262,898",7.0,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2022,"75,158","55,143","20,016","1,001,242","818,840",2.7,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2023,"37,057","22,291","14,766","347,449","332,091",5.8,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2024,"39,810","18,438","21,372","394,696","367,266",5.4,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,2019–2024,"34,378","22,422","11,956","281,332","282,867",7.4,recovered
+DE-LU,0,4.5,1.4,Neural economic estimate,2024,Without 2022,"26,222","15,878","10,344","147,692","183,371",9.2,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2019,"19,873","17,024","2,849","27,057","77,244",13.2,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2020,"17,652","13,810","3,843","-11,050","48,874",15.3,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2021,"50,741","43,773","6,968","556,719","471,579",4.4,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2022,"122,750","106,414","16,335","1,792,326","1,391,489",1.7,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2023,"54,933","43,016","11,916","628,646","525,128",4.1,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2024,"52,229","35,582","16,647","582,257","490,591",4.3,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,2019–2024,"53,030","43,270","9,760","570,469","481,815",4.2,recovered
+DE-LU,1,3.5,1.5,Daily rolling optimizer,2023,Without 2022,"39,086","30,641","8,445","339,548","309,894",7.1,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2019,"18,796","17,024","1,772","8,585","63,492",14.1,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2020,"16,977","13,810","3,167","-22,641","40,244",16.1,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2021,"49,920","43,773","6,147","542,635","461,092",4.5,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2022,"120,727","106,414","14,313","1,757,618","1,365,649",1.8,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2023,"53,825","43,016","10,809","609,642","510,979",4.2,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2024,"52,192","35,582","16,610","581,617","490,115",4.3,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,2019–2024,"52,073","43,270","8,803","553,781","469,391",4.3,recovered
+DE-LU,1,3.5,1.5,Neural economic estimate,2023,Without 2022,"38,342","30,641","7,701","326,518","300,194",7.2,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2019,"19,899","17,024","2,875","5,584","77,572",14.5,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2020,"17,689","13,810","3,879","-32,332","49,344",16.9,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2021,"50,942","43,773","7,169","538,267","474,155",4.8,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2022,"123,370","106,414","16,956","1,781,057","1,399,413",1.9,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2023,"55,028","43,016","12,012","608,372","526,348",4.4,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2024,"52,454","35,582","16,872","564,203","493,465",4.7,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,2019–2024,"53,230","43,270","9,960","551,895","484,301",4.6,recovered
+DE-LU,1,4.5,1.5,Daily rolling optimizer,2024,Without 2022,"39,202","30,641","8,561","319,564","311,330",7.5,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2019,"18,796","17,024","1,772","-13,339","63,484",15.6,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2020,"17,132","13,810","3,323","-41,888","42,229",17.6,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2021,"50,181","43,773","6,408","525,194","464,423",4.9,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2022,"121,384","106,414","14,970","1,746,984","1,374,046",1.9,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2023,"54,783","43,016","11,767","604,174","523,223",4.4,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2024,"53,977","35,582","18,395","590,334","512,919",4.5,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,2019–2024,"52,709","43,270","9,439","541,769","476,762",4.7,recovered
+DE-LU,1,4.5,1.5,Neural economic estimate,2024,Without 2022,"38,974","30,641","8,333","314,722","307,726",7.5,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2019,"12,417","9,016","3,401","-64,394","17,317",21.3,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2020,"12,856","5,867","6,989","-56,849","22,933",20.2,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2021,"33,955","20,642","13,313","305,187","292,470",6.1,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2022,"81,794","51,300","30,494","1,126,056","903,607",2.4,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2023,"39,150","20,335","18,815","394,333","358,839",5.2,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2024,"41,031","16,591","24,441","426,609","382,869",5.0,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,2019–2024,"36,867","20,625","16,242","334,666","314,417",5.6,recovered
+DK1,0,4.0,1.4,Daily rolling optimizer,2023,Without 2022,"27,882","14,490","13,392","186,955","204,446",8.5,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,2019,"10,757","9,016","1,742","-92,868","-3,882",—,not recovered within 40 years
+DK1,0,4.0,1.4,Neural economic estimate,2023,2020,"10,048","5,867","4,181","-105,041","-12,945",—,not recovered within 40 years
+DK1,0,4.0,1.4,Neural economic estimate,2023,2021,"29,343","20,642","8,700","226,040","233,544",7.2,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,2022,"70,625","51,300","19,325","934,407","760,924",2.8,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,2023,"34,435","20,335","14,100","313,424","298,602",6.0,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,2024,"34,992","16,591","18,401","322,977","305,715",5.9,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,2019–2024,"31,700","20,625","11,075","248,541","250,296",8.2,recovered
+DK1,0,4.0,1.4,Neural economic estimate,2023,Without 2022,"23,915","14,490","9,425","120,674","155,100",9.5,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2019,"11,297","9,016","2,281","-94,568","3,009",—,not recovered within 40 years
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2020,"10,998","5,867","5,131","-99,697",-810,—,not recovered within 40 years
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2021,"29,832","20,642","9,190","223,488","239,802",7.4,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2022,"73,319","51,300","22,019","969,675","795,339",2.8,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2023,"33,975","20,335","13,639","294,565","292,719",6.4,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2024,"34,279","16,591","17,689","299,795","296,612",6.4,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,2019–2024,"32,283","20,625","11,658","248,456","258,390",8.3,recovered
+DK1,0,4.5,1.4,Daily rolling optimizer,2024,Without 2022,"24,076","14,490","9,586","113,132","157,641",9.7,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,2019,"10,670","9,016","1,654","-105,327","-5,001",—,not recovered within 40 years
+DK1,0,4.5,1.4,Neural economic estimate,2024,2020,"10,079","5,867","4,212","-115,461","-12,546",—,not recovered within 40 years
+DK1,0,4.5,1.4,Neural economic estimate,2024,2021,"29,529","20,642","8,887","218,280","235,925",7.5,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,2022,"71,104","51,300","19,804","931,669","767,043",2.9,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,2023,"34,911","20,335","14,575","310,623","304,674",6.2,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,2024,"35,676","16,591","19,085","323,754","314,450",6.1,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,2019–2024,"31,995","20,625","11,370","242,178","253,716",8.5,recovered
+DK1,0,4.5,1.4,Neural economic estimate,2024,Without 2022,"24,173","14,490","9,683","113,811","158,147",9.7,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2019,"19,272","17,398","1,874","16,744","69,566",13.7,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2020,"15,356","11,323","4,033","-50,454","19,538",18.5,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2021,"46,579","39,835","6,744","485,314","418,417",4.9,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2022,"114,983","98,998","15,985","1,659,062","1,292,274",1.9,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2023,"50,458","39,243","11,215","551,867","467,966",4.5,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2024,"46,696","32,017","14,680","487,315","419,907",4.9,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,2019–2024,"48,891","39,802","9,089","502,193","430,983",4.6,recovered
+DK1,1,3.5,1.5,Daily rolling optimizer,2023,Without 2022,"35,672","27,963","7,709","283,005","267,798",7.5,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2019,"18,285","17,398",887,-192,"56,958",14.6,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2020,"14,877","11,323","3,555","-58,668","13,422",19.3,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2021,"45,943","39,835","6,107","474,388","410,283",5.0,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2022,"113,224","98,998","14,226","1,628,880","1,269,803",1.9,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2023,"50,093","39,243","10,850","545,606","463,305",4.5,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2024,"46,850","32,017","14,834","489,962","421,877",4.8,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,2019–2024,"48,212","39,802","8,410","490,063","421,953",4.7,recovered
+DK1,1,3.5,1.5,Neural economic estimate,2023,Without 2022,"35,210","27,963","7,247","274,668","261,591",7.6,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2019,"19,213","17,398","1,815","-6,187","68,809",15.2,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2020,"15,499","11,323","4,177","-69,906","21,370",20.3,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2021,"46,833","39,835","6,997","467,751","421,656",5.3,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2022,"115,845","98,998","16,847","1,651,942","1,303,287",2.0,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2023,"50,778","39,243","11,536","535,450","472,058",4.8,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2024,"46,974","32,017","14,958","470,173","423,459",5.3,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,2019–2024,"49,190","39,802","9,388","485,213","434,657",4.9,recovered
+DK1,1,4.5,1.5,Daily rolling optimizer,2024,Without 2022,"35,859","27,963","7,896","264,159","270,082",8.0,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2019,"18,197","17,398",799,"-23,615","55,833",16.3,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2020,"15,088","11,323","3,765","-76,971","16,110",21.0,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2021,"46,259","39,835","6,423","457,894","414,318",5.3,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2022,"113,960","98,998","14,962","1,619,586","1,279,198",2.0,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2023,"51,079","39,243","11,836","540,602","475,894",4.8,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2024,"48,465","32,017","16,448","495,754","442,504",5.1,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,2019–2024,"48,841","39,802","9,039","477,976","429,268",5.0,recovered
+DK1,1,4.5,1.5,Neural economic estimate,2024,Without 2022,"35,817","27,963","7,854","262,487","268,837",8.0,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2019,"11,840","9,115","2,725","-4,927","45,275",15.3,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2020,"12,730","5,816","6,914","10,342","56,643",14.0,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2021,"27,241","14,973","12,268","259,339","242,021",5.7,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2022,"65,449","31,882","33,567","914,958","730,130",2.2,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2023,"23,952","11,686","12,266","202,903","200,004",6.6,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2024,"24,234","9,458","14,776","207,747","203,611",6.5,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,2019–2024,"27,574","13,822","13,753","255,996","239,533",5.5,recovered
+FI,0,3.0,1.3,Daily rolling optimizer,2023,Without 2022,"19,999","10,210","9,790","128,981","144,969",8.4,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2019,"10,684","9,115","1,569","-24,760","30,510",17.6,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2020,"10,898","5,816","5,083","-21,088","33,243",17.1,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2021,"24,918","14,973","9,946","219,482","212,348",6.3,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2022,"62,085","31,882","30,204","857,236","687,156",2.3,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2023,"22,843","11,686","11,156","183,870","185,835",6.9,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2024,"22,995","9,458","13,537","186,487","187,783",6.9,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,2019–2024,"25,737","13,822","11,916","224,280","215,920",6.2,recovered
+FI,0,3.0,1.3,Neural economic estimate,2023,Without 2022,"18,468","10,210","8,258","102,617","125,341",9.1,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2019,"11,727","9,115","2,612","-17,820","43,834",16.7,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2020,"12,522","5,816","6,707","-4,173","53,994",15.4,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2021,"26,828","14,973","11,856","241,304","236,751",6.2,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2022,"64,266","31,882","32,384","883,693","715,011",2.4,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2023,"23,805","11,686","12,119","189,431","198,132",7.1,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2024,"24,028","9,458","14,570","193,255","200,979",7.0,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,2019–2024,"27,196","13,822","13,375","238,584","234,727",6.2,recovered
+FI,0,3.5,1.3,Daily rolling optimizer,2024,Without 2022,"19,782","10,210","9,573","114,323","142,214",9.0,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2019,"10,681","9,115","1,566","-35,770","30,470",19.0,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2020,"11,121","5,816","5,305","-28,222","36,089",18.0,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2021,"25,396","14,973","10,423","216,721","218,450",6.6,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2022,"63,428","31,882","31,547","869,323","704,312",2.4,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2023,"23,462","11,686","11,775","183,533","193,741",7.2,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2024,"23,759","9,458","14,300","188,630","197,535",7.1,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,2019–2024,"26,308","13,822","12,486","222,654","222,866",6.9,recovered
+FI,0,3.5,1.3,Neural economic estimate,2024,Without 2022,"18,884","10,210","8,674","98,473","130,414",9.4,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2019,"20,730","19,305","1,426","89,218","123,523",10.3,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2020,"18,219","12,317","5,902","46,123","91,439",12.1,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2021,"40,929","31,711","9,219","435,816","381,566",4.7,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2022,"96,353","67,523","28,830","1,386,835","1,089,600",1.9,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2023,"35,191","24,751","10,441","337,355","308,261",5.6,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2024,"33,094","20,032","13,061","301,363","281,465",6.0,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,2019–2024,"40,753","29,273","11,480","421,872","371,185",4.5,recovered
+FI,1,3.5,1.4,Daily rolling optimizer,2023,Without 2022,"29,633","21,623","8,010","234,889","231,976",7.4,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2019,"19,609","19,305",304,"69,978","109,199",11.0,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2020,"16,789","12,317","4,472","21,586","73,171",13.4,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2021,"39,275","31,711","7,565","407,435","360,436",5.0,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2022,"92,570","67,523","25,047","1,321,917","1,041,269",2.0,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2023,"34,291","24,751","9,540","321,909","296,762",5.8,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2024,"32,460","20,032","12,428","290,486","273,367",6.1,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,2019–2024,"39,166","29,273","9,893","394,324","350,675",4.7,recovered
+FI,1,3.5,1.4,Neural economic estimate,2023,Without 2022,"28,485","21,623","6,862","214,950","217,131",7.6,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2019,"21,124","19,305","1,819","85,018","128,554",10.6,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2020,"19,738","12,317","7,421","61,226","110,840",11.6,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2021,"43,532","31,711","11,821","469,521","414,816",4.7,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2022,"102,544","67,523","35,021","1,482,110","1,168,690",1.9,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2023,"38,265","24,751","13,514","379,141","347,529",5.4,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2024,"37,257","20,032","17,224","361,838","334,646",5.5,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,2019–2024,"43,743","29,273","14,470","460,111","407,811",4.4,recovered
+FI,1,4.0,1.4,Daily rolling optimizer,2024,Without 2022,"31,983","21,623","10,360","262,739","260,867",7.3,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2019,"19,571","19,305",266,"58,362","108,708",11.7,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2020,"16,974","12,317","4,657","13,810","75,539",14.0,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2021,"39,602","31,711","7,891","402,080","364,607",5.2,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2022,"93,606","67,523","26,083","1,328,743","1,054,508",2.1,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2023,"34,798","24,751","10,047","319,646","303,235",6.0,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2024,"33,151","20,032","13,118","291,384","282,193",6.3,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,2019–2024,"39,617","29,273","10,344","390,689","356,126",5.0,recovered
+FI,1,4.0,1.4,Neural economic estimate,2024,Without 2022,"28,819","21,623","7,196","209,430","221,178",7.9,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2019,"11,267","9,239","2,028","-73,162","2,631",22.9,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2020,"10,187","7,563","2,624","-91,698","-11,169",—,not recovered within 40 years
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2021,"31,444","25,569","5,875","273,050","260,387",6.3,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2022,"75,108","64,612","10,496","1,022,287","818,194",2.5,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2023,"32,951","22,684","10,267","298,920","279,647",6.0,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2024,"27,565","13,625","13,940","206,495","210,836",7.4,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,2019–2024,"31,420","23,882","7,538","258,631","249,651",7.3,recovered
+FR,0,3.5,1.4,Daily rolling optimizer,2023,Without 2022,"22,683","15,736","6,947","113,348","141,488",9.4,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2019,"11,116","9,239","1,877","-75,753",702,23.4,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2020,"9,920","7,563","2,357","-96,276","-14,577",—,not recovered within 40 years
+FR,0,3.5,1.4,Neural economic estimate,2023,2021,"31,500","25,569","5,931","274,014","261,104",6.3,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2022,"76,629","64,612","12,016","1,048,380","837,620",2.4,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2023,"32,416","22,684","9,732","289,728","272,803",6.1,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2024,"26,205","13,625","12,580","183,163","193,465",7.8,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,2019–2024,"31,298","23,882","7,416","257,091","248,505",7.5,recovered
+FR,0,3.5,1.4,Neural economic estimate,2023,Without 2022,"22,231","15,736","6,495","106,042","136,049",9.6,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2019,"10,105","8,165","1,940","-34,701","23,108",19.0,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2020,"9,121","6,683","2,437","-51,589","10,535",21.9,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2021,"28,183","22,595","5,587","275,500","254,054",5.5,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2022,"67,715","57,099","10,617","953,846","759,082",2.1,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2023,"29,213","20,046","9,167","293,177","267,214",5.3,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2024,"24,490","12,041","12,449","212,141","206,882",6.4,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,2019–2024,"28,138","21,105","7,033","262,341","244,256",5.4,recovered
+FR,0,3.0,1.3,Daily rolling optimizer,2024,Without 2022,"20,222","13,906","6,316","130,630","146,198",8.5,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2019,"9,799","8,165","1,634","-39,943","19,206",19.8,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2020,"8,739","6,683","2,055","-58,143","5,655",23.3,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2021,"27,915","22,595","5,319","270,901","250,629",5.5,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2022,"68,397","57,099","11,298","965,544","767,791",2.1,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2023,"28,495","20,046","8,449","280,860","258,044",5.4,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2024,"23,057","12,041","11,016","187,546","188,571",6.9,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,2019–2024,"27,734","21,105","6,629","255,963","239,508",5.5,recovered
+FR,0,3.0,1.3,Neural economic estimate,2024,Without 2022,"19,601","13,906","5,695","120,395","138,577",8.7,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2019,"19,255","17,830","1,425","27,402","69,344",13.0,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2020,"16,537","14,595","1,943","-19,226","34,630",15.8,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2021,"53,691","49,342","4,349","618,295","509,264",4.0,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2022,"131,441","124,688","6,753","1,952,421","1,502,522",1.6,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2023,"52,218","43,776","8,442","593,024","490,450",4.1,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2024,"38,060","26,294","11,765","350,079","309,577",5.8,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,2019–2024,"51,867","46,087","5,779","567,822","471,687",4.0,recovered
+FR,1,3.0,1.5,Daily rolling optimizer,2023,Without 2022,"35,952","30,367","5,585","301,409","273,343",7.2,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2019,"18,716","17,830",886,"18,155","62,460",13.5,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2020,"16,110","14,595","1,515","-26,559","29,170",16.4,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2021,"52,790","49,342","3,448","602,832","497,752",4.1,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2022,"131,644","124,688","6,955","1,955,894","1,505,108",1.6,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2023,"50,506","43,776","6,730","563,648","468,579",4.3,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2024,"36,190","26,294","9,896","318,003","285,696",6.2,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,2019–2024,"50,993","46,087","4,905","553,709","461,180",4.0,recovered
+FR,1,3.0,1.5,Neural economic estimate,2023,Without 2022,"34,862","30,367","4,495","283,366","259,910",7.4,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2019,"18,126","17,293",833,"44,531","90,253",12.1,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2020,"15,573","14,155","1,418",720,"57,636",14.7,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2021,"50,674","47,855","2,819","603,022","506,051",3.8,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2022,"124,213","120,932","3,281","1,864,880","1,445,505",1.5,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2023,"49,358","42,457","6,901","580,437","489,236",3.9,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2024,"36,437","25,502","10,935","358,728","324,173",5.4,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,2019–2024,"49,063","44,699","4,364","557,010","471,795",3.9,recovered
+FR,1,3.5,1.4,Daily rolling optimizer,2024,Without 2022,"34,033","29,452","4,581","305,481","284,532",6.8,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2019,"17,833","17,293",540,"39,499","86,507",12.4,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2020,"15,411","14,155","1,256","-2,053","55,572",14.9,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2021,"49,787","47,855","1,932","587,806","494,722",3.8,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2022,"123,626","120,932","2,695","1,854,819","1,438,015",1.5,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2023,"47,991","42,457","5,534","556,979","471,771",4.0,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2024,"34,915","25,502","9,413","332,608","304,727",5.6,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,2019–2024,"48,260","44,699","3,562","544,068","462,159",3.9,recovered
+FR,1,3.5,1.4,Neural economic estimate,2024,Without 2022,"33,187","29,452","3,735","291,573","274,177",7.1,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2019,"12,436","9,648","2,787","-64,067","17,559",21.2,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2020,"13,335","7,572","5,763","-48,637","29,047",19.2,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2021,"37,701","24,114","13,586","369,461","340,321",5.4,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2022,"91,380","56,660","34,720","1,290,546","1,026,070",2.1,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2023,"44,737","22,441","22,296","490,191","430,205",4.5,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2024,"45,800","18,151","27,650","508,438","443,791",4.4,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,2019–2024,"40,898","23,098","17,800","400,268","363,257",5.1,recovered
+NL,0,4.0,1.4,Daily rolling optimizer,2023,Without 2022,"30,802","16,385","14,417","234,596","239,915",7.9,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,2019,"11,214","9,648","1,566","-85,032","1,951",—,not recovered within 40 years
+NL,0,4.0,1.4,Neural economic estimate,2023,2020,"11,070","7,572","3,498","-87,507",109,—,not recovered within 40 years
+NL,0,4.0,1.4,Neural economic estimate,2023,2021,"32,922","24,114","8,807","287,457","279,270",6.3,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,2022,"79,536","56,660","22,876","1,087,309","874,761",2.4,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,2023,"39,314","22,441","16,873","397,143","360,931",5.2,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,2024,"39,493","18,151","21,343","400,217","363,219",5.2,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,2019–2024,"35,591","23,098","12,494","312,406","297,844",5.8,recovered
+NL,0,4.0,1.4,Neural economic estimate,2023,Without 2022,"26,803","16,385","10,417","168,213","190,492",8.7,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2019,"11,138","9,648","1,490","-97,288",984,—,not recovered within 40 years
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2020,"11,420","7,572","3,849","-92,444","4,590",—,not recovered within 40 years
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2021,"32,851","24,114","8,737","275,291","278,369",6.7,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2022,"81,291","56,660","24,631","1,106,464","897,178",2.5,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2023,"38,813","22,441","16,372","377,590","354,531",5.5,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2024,"38,457","18,151","20,306","371,471","349,975",5.6,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,2019–2024,"35,662","23,098","12,564","303,240","299,177",6.4,recovered
+NL,0,4.5,1.4,Daily rolling optimizer,2024,Without 2022,"26,536","16,385","10,151","153,137","187,426",9.0,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,2019,"11,116","9,648","1,467","-97,675",696,—,not recovered within 40 years
+NL,0,4.5,1.4,Neural economic estimate,2024,2020,"11,062","7,572","3,491","-98,589",15,—,not recovered within 40 years
+NL,0,4.5,1.4,Neural economic estimate,2024,2021,"33,084","24,114","8,970","279,288","281,345",6.6,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,2022,"80,029","56,660","23,369","1,084,818","881,063",2.5,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,2023,"39,928","22,441","17,487","396,714","368,769",5.4,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,2024,"40,285","18,151","22,135","402,849","373,337",5.3,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,2019–2024,"35,917","23,098","12,820","306,474","301,585",6.2,recovered
+NL,0,4.5,1.4,Neural economic estimate,2024,Without 2022,"27,095","16,385","10,710","161,875","193,931",8.9,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2019,"20,130","18,619","1,511","20,506","80,524",13.6,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2020,"18,638","14,612","4,027","-5,089","61,469",15.0,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2021,"55,479","46,536","8,943","627,066","532,109",4.2,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2022,"134,082","109,342","24,740","1,975,830","1,536,265",1.7,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2023,"61,659","43,306","18,353","733,114","611,062",3.8,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2024,"58,506","35,027","23,479","679,004","570,776",4.0,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,2019–2024,"58,082","44,574","13,509","641,928","543,174",4.1,recovered
+NL,1,4.0,1.5,Daily rolling optimizer,2023,Without 2022,"42,882","31,620","11,262","390,751","356,172",6.5,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2019,"19,251","18,619",632,"5,435","69,304",14.4,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2020,"17,373","14,612","2,761","-26,804","45,302",16.5,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2021,"52,875","46,536","6,339","582,384","498,843",4.4,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2022,"126,836","109,342","17,494","1,851,483","1,443,688",1.8,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2023,"57,099","43,306","13,793","654,863","552,804",4.1,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2024,"53,439","35,027","18,411","592,057","506,045",4.4,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,2019–2024,"54,479","44,574","9,905","582,954","499,268",4.3,recovered
+NL,1,4.0,1.5,Neural economic estimate,2023,Without 2022,"40,007","31,620","8,387","343,367","320,895",7.2,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2019,"19,649","18,619","1,030","1,300","74,382",14.7,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2020,"17,550","14,612","2,938","-34,725","47,562",17.1,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2021,"53,179","46,536","6,643","576,646","502,728",4.6,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2022,"128,755","109,342","19,412","1,873,452","1,468,201",1.8,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2023,"57,610","43,306","14,304","652,682","559,337",4.2,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2024,"52,863","35,027","17,835","571,218","498,687",4.6,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,2019–2024,"54,934","44,574","10,360","580,074","505,281",4.4,recovered
+NL,1,4.5,1.5,Daily rolling optimizer,2024,Without 2022,"40,170","31,620","8,550","335,467","323,170",7.3,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2019,"19,162","18,619",543,"-7,051","68,165",15.2,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2020,"17,381","14,612","2,770","-37,613","45,412",17.3,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2021,"52,914","46,536","6,378","572,091","499,337",4.6,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2022,"127,074","109,342","17,732","1,844,612","1,446,730",1.8,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2023,"57,610","43,306","14,304","652,677","559,334",4.2,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2024,"54,229","35,027","19,202","594,669","516,146",4.5,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,2019–2024,"54,728","44,574","10,155","575,750","502,061",4.5,recovered
+NL,1,4.5,1.5,Neural economic estimate,2024,Without 2022,"40,259","31,620","8,639","336,359","323,835",7.3,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2019,"11,245","9,322","1,923","-84,497","2,349",—,not recovered within 40 years
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2020,"15,014","6,074","8,940","-19,830","50,494",16.4,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2021,"37,736","18,857","18,878","370,059","340,767",5.4,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2022,"89,542","35,623","53,919","1,259,000","1,002,584",2.2,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2023,"36,968","15,195","21,773","356,885","330,959",5.6,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2024,"36,673","11,674","24,999","351,823","327,190",5.6,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,2019–2024,"37,863","16,124","21,739","354,466","329,158",5.4,recovered
+SE4,0,4.0,1.4,Daily rolling optimizer,2023,Without 2022,"27,527","12,225","15,303","182,582","201,190",8.4,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,2019,"9,783","9,322",461,"-109,587","-16,330",—,not recovered within 40 years
+SE4,0,4.0,1.4,Neural economic estimate,2023,2020,"11,141","6,074","5,068","-86,275","1,025",—,not recovered within 40 years
+SE4,0,4.0,1.4,Neural economic estimate,2023,2021,"30,991","18,857","12,133","254,322","254,601",6.8,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,2022,"73,674","35,623","38,051","986,726","799,876",2.6,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,2023,"29,791","15,195","14,596","233,737","239,275",7.1,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,2024,"29,655","11,674","17,980","231,398","237,534",7.1,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,2019–2024,"30,839","16,124","14,715","237,413","242,012",8.3,recovered
+SE4,0,4.0,1.4,Neural economic estimate,2023,Without 2022,"22,272","12,225","10,048","94,855","135,877",10.0,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2019,"9,681","8,238","1,443","-63,888","17,693",23.6,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2020,"13,101","5,368","7,734","-5,194","61,391",15.5,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2021,"32,610","16,665","15,945","329,554","310,611",5.3,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2022,"76,850","31,480","45,370","1,088,674","875,777",2.1,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2023,"32,307","13,428","18,879","324,352","306,738",5.3,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2024,"32,383","10,317","22,066","325,664","307,715",5.3,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,2019–2024,"32,822","14,249","18,573","317,465","301,610",5.2,recovered
+SE4,0,4.0,1.3,Daily rolling optimizer,2024,Without 2022,"24,016","10,803","13,213","171,184","192,704",8.2,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2019,"8,574","8,238",335,"-82,888","3,547",—,not recovered within 40 years
+SE4,0,4.0,1.3,Neural economic estimate,2024,2020,"9,932","5,368","4,564","-59,584","20,897",22.7,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2021,"27,649","16,665","10,985","244,434","247,239",6.3,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2022,"65,759","31,480","34,279","898,359","734,087",2.5,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2023,"26,817","13,428","13,389","230,154","236,607",6.5,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2024,"26,959","10,317","16,642","232,595","238,425",6.5,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,2019–2024,"27,615","14,249","13,366","230,727","237,034",7.4,recovered
+SE4,0,4.0,1.3,Neural economic estimate,2024,Without 2022,"19,986","10,803","9,183","103,883","142,598",9.4,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2019,"17,898","17,448",450,"40,621","87,343",12.3,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2020,"16,056","11,368","4,688","9,013","63,810",14.2,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2021,"43,955","35,295","8,660","487,732","420,217",4.4,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2022,"96,756","66,673","30,083","1,393,748","1,094,747",1.9,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2023,"39,646","28,440","11,206","413,791","365,168",4.9,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2024,"35,638","21,850","13,788","345,021","313,969",5.5,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,2019–2024,"41,658","30,179","11,479","433,557","379,884",4.5,recovered
+SE4,1,3.5,1.4,Daily rolling optimizer,2023,Without 2022,"30,639","22,880","7,758","249,208","242,636",7.4,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2019,"16,887","17,448",-561,"23,263","74,420",13.3,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2020,"15,159","11,368","3,790","-6,388","52,345",15.2,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2021,"42,831","35,295","7,537","468,450","405,862",4.5,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2022,"93,636","66,673","26,963","1,340,215","1,054,892",2.0,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2023,"38,696","28,440","10,256","397,497","353,037",5.0,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2024,"35,710","21,850","13,860","346,258","314,890",5.5,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,2019–2024,"40,487","30,179","10,307","413,062","364,626",4.6,recovered
+SE4,1,3.5,1.4,Neural economic estimate,2023,Without 2022,"29,857","22,880","6,976","235,444","232,389",7.5,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2019,"18,049","17,448",601,"32,253","89,270",12.9,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2020,"17,377","11,368","6,009","20,724","80,687",13.6,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2021,"46,445","35,295","11,150","519,502","452,027",4.3,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2022,"103,829","66,673","37,156","1,504,161","1,185,107",1.9,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2023,"43,182","28,440","14,742","463,509","410,340",4.7,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2024,"40,274","21,850","18,424","413,616","373,195",5.1,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,2019–2024,"44,859","30,179","14,680","474,875","418,803",4.4,recovered
+SE4,1,4.0,1.4,Daily rolling optimizer,2024,Without 2022,"33,065","22,880","10,185","278,022","272,245",7.2,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2019,"16,817","17,448",-631,"11,115","73,533",14.1,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2020,"15,311","11,368","3,943","-14,724","54,296",16.0,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2021,"43,148","35,295","7,853","462,926","409,907",4.7,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2022,"94,765","66,673","28,091","1,348,620","1,069,307",2.0,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2023,"39,247","28,440","10,807","395,994","360,076",5.2,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2024,"36,500","21,850","14,650","348,854","324,980",5.6,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,2019–2024,"40,965","30,179","10,786","409,809","370,360",4.8,recovered
+SE4,1,4.0,1.4,Neural economic estimate,2024,Without 2022,"30,205","22,880","7,324","230,108","236,573",7.7,recovered

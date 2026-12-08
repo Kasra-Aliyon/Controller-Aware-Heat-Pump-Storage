@@ -1,0 +1,62 @@
+[
+  {
+    "row_id": 134398,
+    "plant_id": 311,
+    "group_id": 46,
+    "zone_month": "DE-LU:2022-11"
+  },
+  {
+    "row_id": 15029,
+    "plant_id": 34,
+    "group_id": 341,
+    "zone_month": "NL:2023-06"
+  },
+  {
+    "row_id": 168318,
+    "plant_id": 389,
+    "group_id": 270,
+    "zone_month": "FR:2023-07"
+  },
+  {
+    "row_id": 85792,
+    "plant_id": 198,
+    "group_id": 256,
+    "zone_month": "FR:2022-05"
+  },
+  {
+    "row_id": 625403,
+    "plant_id": 1447,
+    "group_id": 299,
+    "zone_month": "NL:2019-12"
+  },
+  {
+    "row_id": 783628,
+    "plant_id": 1813,
+    "group_id": 412,
+    "zone_month": "SE4:2023-05"
+  },
+  {
+    "row_id": 570017,
+    "plant_id": 1319,
+    "group_id": 209,
+    "zone_month": "FI:2024-06"
+  },
+  {
+    "row_id": 637766,
+    "plant_id": 1476,
+    "group_id": 134,
+    "zone_month": "DK1:2024-03"
+  },
+  {
+    "row_id": 369535,
+    "plant_id": 855,
+    "group_id": 175,
+    "zone_month": "FI:2021-08"
+  },
+  {
+    "row_id": 43233,
+    "plant_id": 100,
+    "group_id": 33,
+    "zone_month": "DE-LU:2021-10"
+  }
+]

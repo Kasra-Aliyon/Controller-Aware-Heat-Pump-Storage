@@ -1,0 +1,7 @@
+Evaluation,Seed,Total-saving median error (%),Break-even median error (%),Tank-only median error (%),Tank signed median bias (%),Tank share of total saving (%),Tank-error observations
+Unseen zones,11,2.7,5.0,11.0,+1.7,24.3,"68,182"
+Unseen zones,23,2.8,5.2,11.7,+5.2,24.3,"68,182"
+Unseen zones,47,2.6,4.9,10.9,+2.7,24.3,"68,182"
+Unseen years,11,3.1,5.8,10.2,+8.0,33.7,"23,213"
+Unseen years,23,3.2,6.0,10.4,+8.5,33.7,"23,213"
+Unseen years,47,3.3,6.2,10.9,+9.0,33.7,"23,213"

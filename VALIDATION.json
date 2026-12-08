@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "python": "3.12.11",
+  "unit_checks": 8,
+  "unit_elapsed_seconds": 3.071,
+  "summary_reproduction": {
+    "S1": {
+      "zone_periods": 48,
+      "positive_tank_increments_in_combined_periods": 12
+    },
+    "S3": {
+      "plants": 2000,
+      "declared_monthly_observations": 864000,
+      "available_monthly_observations": 840024
+    },
+    "S4": {
+      "split_seed_summaries": 6,
+      "economic_observations_per_seed": {
+        "lozo": 70002,
+        "time": 23334
+      }
+    },
+    "S5a": {
+      "cases": 24,
+      "positive_proposed": 24,
+      "median_NPV_fraction": 0.839741429608263,
+      "grid_optima_at_8h": 17
+    },
+    "S5b": {
+      "annual_observations": 108,
+      "features": 11,
+      "leading_feature": "D"
+    },
+    "elapsed_seconds": 1.1898723330232315
+  },
+  "model_recheck": {
+    "summaries": [
+      {
+        "split": "lozo",
+        "seed": 11,
+        "declared": 72000,
+        "scored": 70002
+      },
+      {
+        "split": "lozo",
+        "seed": 23,
+        "declared": 72000,
+        "scored": 70002
+      },
+      {
+        "split": "lozo",
+        "seed": 47,
+        "declared": 72000,
+        "scored": 70002
+      },
+      {
+        "split": "time",
+        "seed": 11,
+        "declared": 24000,
+        "scored": 23334
+      },
+      {
+        "split": "time",
+        "seed": 23,
+        "declared": 24000,
+        "scored": 23334
+      },
+      {
+        "split": "time",
+        "seed": 47,
+        "declared": 24000,
+        "scored": 23334
+      }
+    ],
+    "elapsed_seconds": 6.923390833020676,
+    "source": "saved fitted coefficients and monthly economic bills"
+  },
+  "figure_render": "All six figures rendered with figstyle format/font/resolution checks; Figure 3 display inspected",
+  "full_campaign_rerun": false,
+  "package_changes": "Portability and reporting only; original scientific sources verified unchanged",
+  "standalone_export": {
+    "tests": 8,
+    "test_seconds": 2.898,
+    "summary_seconds": 1.2345681670121849,
+    "economic_model_seconds": 7.332044832990505,
+    "models": 21,
+    "figures": 6,
+    "format_count_per_figure": 5,
+    "reconstruction_CLI_help": "available",
+    "original_workspace_sources_needed": false
+  }
+}

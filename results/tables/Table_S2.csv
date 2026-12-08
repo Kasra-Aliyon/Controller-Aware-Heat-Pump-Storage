@@ -1,0 +1,193 @@
+Zone,Operating mode,Period,Total saving (EUR/year),Oversizing (EUR/year),Storage (EUR/year),Project NPV (EUR),Break-even tank capital (EUR),Payback (years),No-tank NPV (EUR),Payback description
+FI,Daily rolling optimizer,2019,"12,548","10,783","1,765","-52,621","-16,336",19.0,"-52,220",recovered
+FI,Daily rolling optimizer,2020,"11,339","6,880","4,459","-73,354","-31,772",21.9,"-119,196",recovered
+FI,Daily rolling optimizer,2021,"25,595","17,713","7,882","171,257","150,341",7.8,"66,689",recovered
+FI,Daily rolling optimizer,2022,"59,635","37,717","21,918","755,357","585,204",3.1,"409,937",recovered
+FI,Daily rolling optimizer,2023,"21,599","13,825","7,774","102,699","99,299",9.5,-23,recovered
+FI,Daily rolling optimizer,2024,"20,733","11,190","9,543","87,832","88,231",10.0,"-45,247",recovered
+FI,Daily rolling optimizer,2019–2024,"25,242","16,351","8,890","158,317","140,707",9.1,"40,997",recovered
+FI,Daily rolling optimizer,Without 2022,"18,363","12,078","6,285","42,637","54,584",12.3,"-31,345",recovered
+FI,"Oversized, no tank",2019,"10,783","10,783",0,"-52,220","-38,878",19.3,"-52,220",recovered
+FI,"Oversized, no tank",2020,"6,880","6,880",0,"-119,196","-88,741",—,"-119,196",not recovered within 40 years
+FI,"Oversized, no tank",2021,"17,713","17,713",0,"66,689","49,650",10.2,"66,689",recovered
+FI,"Oversized, no tank",2022,"37,717","37,717",0,"409,937","305,199",4.3,"409,937",recovered
+FI,"Oversized, no tank",2023,"13,825","13,825",0,-23,-17,13.9,-23,recovered
+FI,"Oversized, no tank",2024,"11,190","11,190",0,"-45,247","-33,686",18.3,"-45,247",recovered
+FI,"Oversized, no tank",2019–2024,"16,351","16,351",0,"40,997","30,523",10.8,"40,997",recovered
+FI,"Oversized, no tank",Without 2022,"12,078","12,078",0,"-31,345","-23,337",17.1,"-31,345",recovered
+FI,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+FI,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+FI,Fixed 4/4,2019,"11,671","10,783",887,"-67,670",—,—,—,—
+FI,Fixed 4/4,2020,"9,384","6,880","2,504","-106,906",—,—,—,—
+FI,Fixed 4/4,2021,"21,901","17,713","4,188","107,874",—,—,—,—
+FI,Fixed 4/4,2022,"50,183","37,717","12,466","593,166",—,—,—,—
+FI,Fixed 4/4,2023,"18,549","13,825","4,724","50,357",—,—,—,—
+FI,Fixed 4/4,2024,"16,535","11,190","5,346","15,805",—,—,—,—
+FI,Fixed 4/4,2019–2024,"21,371","16,351","5,019","93,712",—,—,—,—
+FI,Fixed 4/4,Without 2022,"15,608","12,078","3,530","-3,330",—,—,—,—
+DE-LU,Daily rolling optimizer,2019,"11,482","9,223","2,259","-70,910","-29,952",21.5,"-78,995",recovered
+DE-LU,Daily rolling optimizer,2020,"10,511","7,481","3,029","-87,576","-42,361",—,"-108,878",not recovered within 40 years
+DE-LU,Daily rolling optimizer,2021,"29,782","23,714","6,068","243,109","203,835",6.6,"169,661",recovered
+DE-LU,Daily rolling optimizer,2022,"71,944","57,650","14,294","966,564","742,448",2.5,"751,966",recovered
+DE-LU,Daily rolling optimizer,2023,"32,638","23,304","9,334","292,109","240,315",5.9,"162,625",recovered
+DE-LU,Daily rolling optimizer,2024,"31,695","19,277","12,419","275,934","228,273",6.1,"93,519",recovered
+DE-LU,Daily rolling optimizer,2019–2024,"31,342","23,441","7,901","254,293","212,161",6.7,"155,739",recovered
+DE-LU,Daily rolling optimizer,Without 2022,"23,222","16,600","6,622","120,005","112,184",9.1,"41,492",recovered
+DE-LU,"Oversized, no tank",2019,"9,223","9,223",0,"-78,995","-58,812",—,"-78,995",not recovered within 40 years
+DE-LU,"Oversized, no tank",2020,"7,481","7,481",0,"-108,878","-81,060",—,"-108,878",not recovered within 40 years
+DE-LU,"Oversized, no tank",2021,"23,714","23,714",0,"169,661","126,313",7.2,"169,661",recovered
+DE-LU,"Oversized, no tank",2022,"57,650","57,650",0,"751,966","559,840",2.7,"751,966",recovered
+DE-LU,"Oversized, no tank",2023,"23,304","23,304",0,"162,625","121,075",7.4,"162,625",recovered
+DE-LU,"Oversized, no tank",2024,"19,277","19,277",0,"93,519","69,625",9.2,"93,519",recovered
+DE-LU,"Oversized, no tank",2019–2024,"23,441","23,441",0,"155,739","115,948",8.8,"155,739",recovered
+DE-LU,"Oversized, no tank",Without 2022,"16,600","16,600",0,"41,492","30,891",12.2,"41,492",recovered
+DE-LU,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+DE-LU,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+DE-LU,Fixed 4/4,2019,"10,234","9,223","1,011","-92,327",—,—,—,—
+DE-LU,Fixed 4/4,2020,"9,054","7,481","1,573","-112,571",—,—,—,—
+DE-LU,Fixed 4/4,2021,"26,325","23,714","2,611","183,783",—,—,—,—
+DE-LU,Fixed 4/4,2022,"63,740","57,650","6,091","825,800",—,—,—,—
+DE-LU,Fixed 4/4,2023,"27,698","23,304","4,394","207,342",—,—,—,—
+DE-LU,Fixed 4/4,2024,"25,490","19,277","6,213","169,454",—,—,—,—
+DE-LU,Fixed 4/4,2019–2024,"27,090","23,441","3,649","184,543",—,—,—,—
+DE-LU,Fixed 4/4,Without 2022,"19,760","16,600","3,160","62,843",—,—,—,—
+FR,Daily rolling optimizer,2019,"11,226","9,659","1,567","-75,302","-33,222",22.2,"-71,505",recovered
+FR,Daily rolling optimizer,2020,"9,822","7,907","1,916","-99,388","-51,154",—,"-101,579",not recovered within 40 years
+FR,Daily rolling optimizer,2021,"31,287","26,731","4,556","268,928","223,058",6.2,"221,429",recovered
+FR,Daily rolling optimizer,2022,"75,872","67,550","8,322","1,033,958","792,623",2.4,"921,841",recovered
+FR,Daily rolling optimizer,2023,"31,018","23,715","7,302","264,309","219,618",6.3,"169,686",recovered
+FR,Daily rolling optimizer,2024,"23,639","14,245","9,394","137,694","125,354",8.6,"7,178",recovered
+FR,Daily rolling optimizer,2019–2024,"30,477","24,968","5,509","243,130","203,850",7.5,"184,206",recovered
+FR,Daily rolling optimizer,Without 2022,"21,398","16,451","4,947","91,416","90,899",9.7,"40,714",recovered
+FR,"Oversized, no tank",2019,"9,659","9,659",0,"-71,505","-53,235",22.5,"-71,505",recovered
+FR,"Oversized, no tank",2020,"7,907","7,907",0,"-101,579","-75,626",—,"-101,579",not recovered within 40 years
+FR,"Oversized, no tank",2021,"26,731","26,731",0,"221,429","164,854",6.3,"221,429",recovered
+FR,"Oversized, no tank",2022,"67,550","67,550",0,"921,841","686,311",2.3,"921,841",recovered
+FR,"Oversized, no tank",2023,"23,715","23,715",0,"169,686","126,331",7.2,"169,686",recovered
+FR,"Oversized, no tank",2024,"14,245","14,245",0,"7,178","5,344",13.3,"7,178",recovered
+FR,"Oversized, no tank",2019–2024,"24,968","24,968",0,"184,206","137,141",8.3,"184,206",recovered
+FR,"Oversized, no tank",Without 2022,"16,451","16,451",0,"40,714","30,311",12.2,"40,714",recovered
+FR,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+FR,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+FR,Fixed 4/4,2019,"10,156","9,659",497,"-93,659",—,—,—,—
+FR,Fixed 4/4,2020,"8,724","7,907",817,"-118,236",—,—,—,—
+FR,Fixed 4/4,2021,"28,119","26,731","1,388","214,570",—,—,—,—
+FR,Fixed 4/4,2022,"69,257","67,550","1,707","920,456",—,—,—,—
+FR,Fixed 4/4,2023,"26,581","23,715","2,866","188,182",—,—,—,—
+FR,Fixed 4/4,2024,"18,295","14,245","4,050","45,998",—,—,—,—
+FR,Fixed 4/4,2019–2024,"26,855","24,968","1,888","183,806",—,—,—,—
+FR,Fixed 4/4,Without 2022,"18,375","16,451","1,924","41,522",—,—,—,—
+NL,Daily rolling optimizer,2019,"11,291","10,087","1,204","-74,193","-32,397",22.1,"-64,168",recovered
+NL,Daily rolling optimizer,2020,"10,606","7,916","2,690","-85,938","-41,141",—,"-101,422",not recovered within 40 years
+NL,Daily rolling optimizer,2021,"31,367","25,211","6,156","270,298","224,077",6.2,"195,344",recovered
+NL,Daily rolling optimizer,2022,"76,293","59,236","17,057","1,041,195","798,010",2.4,"779,185",recovered
+NL,Daily rolling optimizer,2023,"34,564","23,461","11,103","325,153","264,917",5.6,"165,322",recovered
+NL,Daily rolling optimizer,2024,"31,975","18,976","12,999","280,727","231,841",6.1,"88,360",recovered
+NL,Daily rolling optimizer,2019–2024,"32,683","24,148","8,535","276,544","228,728",5.9,"168,505",recovered
+NL,Daily rolling optimizer,Without 2022,"23,960","17,130","6,830","132,197","121,261",8.9,"51,019",recovered
+NL,"Oversized, no tank",2019,"10,087","10,087",0,"-64,168","-47,773",21.2,"-64,168",recovered
+NL,"Oversized, no tank",2020,"7,916","7,916",0,"-101,422","-75,509",—,"-101,422",not recovered within 40 years
+NL,"Oversized, no tank",2021,"25,211","25,211",0,"195,344","145,434",6.8,"195,344",recovered
+NL,"Oversized, no tank",2022,"59,236","59,236",0,"779,185","580,104",2.7,"779,185",recovered
+NL,"Oversized, no tank",2023,"23,461","23,461",0,"165,322","123,083",7.3,"165,322",recovered
+NL,"Oversized, no tank",2024,"18,976","18,976",0,"88,360","65,784",9.4,"88,360",recovered
+NL,"Oversized, no tank",2019–2024,"24,148","24,148",0,"168,505","125,452",8.5,"168,505",recovered
+NL,"Oversized, no tank",Without 2022,"17,130","17,130",0,"51,019","37,983",11.3,"51,019",recovered
+NL,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+NL,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+NL,Fixed 4/4,2019,"10,347","10,087",260,"-90,378",—,—,—,—
+NL,Fixed 4/4,2020,"9,147","7,916","1,231","-110,971",—,—,—,—
+NL,Fixed 4/4,2021,"27,779","25,211","2,568","208,735",—,—,—,—
+NL,Fixed 4/4,2022,"67,345","59,236","8,109","887,654",—,—,—,—
+NL,Fixed 4/4,2023,"29,319","23,461","5,858","235,157",—,—,—,—
+NL,Fixed 4/4,2024,"25,825","18,976","6,849","175,211",—,—,—,—
+NL,Fixed 4/4,2019–2024,"28,294","24,148","4,146","204,654",—,—,—,—
+NL,Fixed 4/4,Without 2022,"20,484","17,130","3,353","74,912",—,—,—,—
+DK1,Daily rolling optimizer,2019,"10,977","9,425","1,551","-79,579","-36,407",23.0,"-75,519",recovered
+DK1,Daily rolling optimizer,2020,"9,266","6,134","3,132","-108,937","-58,264",—,"-131,996",not recovered within 40 years
+DK1,Daily rolling optimizer,2021,"27,140","21,581","5,560","197,777","170,085",7.3,"133,057",recovered
+DK1,Daily rolling optimizer,2022,"67,184","53,632","13,552","884,890","681,642",2.7,"683,025",recovered
+DK1,Daily rolling optimizer,2023,"29,918","21,260","8,658","245,432","205,564",6.5,"127,548",recovered
+DK1,Daily rolling optimizer,2024,"28,098","17,345","10,753","214,205","182,316",7.0,"60,373",recovered
+DK1,Daily rolling optimizer,2019–2024,"28,764","21,563","7,201","211,790","180,518",8.3,"124,614",recovered
+DK1,Daily rolling optimizer,Without 2022,"21,080","15,149","5,931","84,537","85,778",9.9,"17,446",recovered
+DK1,"Oversized, no tank",2019,"9,425","9,425",0,"-75,519","-56,224",23.3,"-75,519",recovered
+DK1,"Oversized, no tank",2020,"6,134","6,134",0,"-131,996","-98,271",—,"-131,996",not recovered within 40 years
+DK1,"Oversized, no tank",2021,"21,581","21,581",0,"133,057","99,061",8.1,"133,057",recovered
+DK1,"Oversized, no tank",2022,"53,632","53,632",0,"683,025","508,513",3.0,"683,025",recovered
+DK1,"Oversized, no tank",2023,"21,260","21,260",0,"127,548","94,959",8.2,"127,548",recovered
+DK1,"Oversized, no tank",2024,"17,345","17,345",0,"60,373","44,948",10.5,"60,373",recovered
+DK1,"Oversized, no tank",2019–2024,"21,563","21,563",0,"124,614","92,775",9.2,"124,614",recovered
+DK1,"Oversized, no tank",Without 2022,"15,149","15,149",0,"17,446","12,988",13.0,"17,446",recovered
+DK1,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+DK1,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+DK1,Fixed 4/4,2019,"9,989","9,425",564,"-96,527",—,—,—,—
+DK1,Fixed 4/4,2020,"7,698","6,134","1,564","-135,846",—,—,—,—
+DK1,Fixed 4/4,2021,"24,170","21,581","2,589","146,806",—,—,—,—
+DK1,Fixed 4/4,2022,"59,714","53,632","6,082","756,713",—,—,—,—
+DK1,Fixed 4/4,2023,"25,642","21,260","4,382","172,068",—,—,—,—
+DK1,Fixed 4/4,2024,"22,707","17,345","5,362","121,709",—,—,—,—
+DK1,Fixed 4/4,2019–2024,"24,987","21,563","3,424","149,740",—,—,—,—
+DK1,Fixed 4/4,Without 2022,"18,041","15,149","2,892","34,321",—,—,—,—
+SE4,Daily rolling optimizer,2019,"10,550","9,746",804,"-86,904","-41,860",—,"-70,015",not recovered within 40 years
+SE4,Daily rolling optimizer,2020,"10,137","6,350","3,787","-93,982","-47,130",—,"-128,289",not recovered within 40 years
+SE4,Daily rolling optimizer,2021,"27,422","19,715","7,707","202,609","173,683",7.2,"101,038",recovered
+SE4,Daily rolling optimizer,2022,"60,686","37,242","23,444","773,390","598,630",3.0,"401,791",recovered
+SE4,Daily rolling optimizer,2023,"25,147","15,886","9,261","163,575","144,622",8.0,"35,337",recovered
+SE4,Daily rolling optimizer,2024,"22,947","12,205","10,742","125,822","116,515",8.9,"-27,820",recovered
+SE4,Daily rolling optimizer,2019–2024,"26,148","16,857","9,291","170,876","150,058",9.0,"48,286",recovered
+SE4,Daily rolling optimizer,Without 2022,"19,241","12,780","6,460","55,473","64,140",12.1,"-20,439",recovered
+SE4,"Oversized, no tank",2019,"9,746","9,746",0,"-70,015","-52,126",22.2,"-70,015",recovered
+SE4,"Oversized, no tank",2020,"6,350","6,350",0,"-128,289","-95,511",—,"-128,289",not recovered within 40 years
+SE4,"Oversized, no tank",2021,"19,715","19,715",0,"101,038","75,223",9.0,"101,038",recovered
+SE4,"Oversized, no tank",2022,"37,242","37,242",0,"401,791","299,133",4.4,"401,791",recovered
+SE4,"Oversized, no tank",2023,"15,886","15,886",0,"35,337","26,309",11.6,"35,337",recovered
+SE4,"Oversized, no tank",2024,"12,205","12,205",0,"-27,820","-20,712",16.3,"-27,820",recovered
+SE4,"Oversized, no tank",2019–2024,"16,857","16,857",0,"48,286","35,949",10.5,"48,286",recovered
+SE4,"Oversized, no tank",Without 2022,"12,780","12,780",0,"-20,439","-15,217",15.5,"-20,439",recovered
+SE4,Right-sized direct,2019,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2020,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2021,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2022,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2023,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2024,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,2019–2024,0,0,0,0,0,0.0,0,recovered
+SE4,Right-sized direct,Without 2022,0,0,0,0,0,0.0,0,recovered
+SE4,Fixed 4/4,2019,"9,786","9,746",39,"-100,017",—,—,—,—
+SE4,Fixed 4/4,2020,"8,309","6,350","1,959","-125,355",—,—,—,—
+SE4,Fixed 4/4,2021,"23,496","19,715","3,781","135,245",—,—,—,—
+SE4,Fixed 4/4,2022,"48,366","37,242","11,124","561,989",—,—,—,—
+SE4,Fixed 4/4,2023,"20,895","15,886","5,009","90,608",—,—,—,—
+SE4,Fixed 4/4,2024,"17,259","12,205","5,053","28,213",—,—,—,—
+SE4,Fixed 4/4,2019–2024,"21,352","16,857","4,494","91,551",—,—,—,—
+SE4,Fixed 4/4,Without 2022,"15,949","12,780","3,168","1,045",—,—,—,—

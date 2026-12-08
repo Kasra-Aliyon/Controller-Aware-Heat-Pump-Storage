@@ -1,0 +1,12 @@
+Quantity,Value,Explanation
+Sampled plants,"2,000",Nine sampled plant coordinates.
+Declared plant-months,"864,000","2,000 plants × 6 zones × 72 months."
+Available economic labels,"840,024",Complete controller trajectories only.
+Unavailable economic labels,"23,976",333 physically infeasible trajectories × 72 months: 72 unsupported planning-cycle and 261 mixed-return cases.
+Economic input coordinates,11,Nine plant parameters and two monthly price summaries.
+Fitted model scalars,"2,098",Shared model; every fitted scalar counted.
+Independent fits,21,Six zone fits and one time fit for each of three seeds.
+Zone evaluation: scored / declared per seed,"70,002 / 72,000","1,998 unavailable = 333 physically infeasible reference trajectories × 6 years."
+Year evaluation: scored / declared per seed,"23,334 / 24,000",666 unavailable = the same 333 reference trajectories × 2 years.
+Annual economic explanations,108,Nine designs × six zones × two years.
+Empirical background rows,64,Complete fitting-set plant-months.

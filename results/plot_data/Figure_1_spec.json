@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    "Real day-ahead prices\n6 zones · 2019–2024",
+    "Heat-pump physics\nMeasured part-load shapes",
+    "Stratified hot-water tank\nMixing, losses and\nelectric trim",
+    "Daily rolling optimizer\nHourly charge, hold\nor discharge",
+    "Hourly bills and economics\nOversizing + storage saving",
+    "2,000-plant dataset\nContinuous simulated\noperation",
+    "Light neural model\n11 economic inputs",
+    "Economic answers\nSaving, NPV, rough size\nand value drivers"
+  ],
+  "positions": [
+    [
+      0.005,
+      0.62
+    ],
+    [
+      0.265,
+      0.62
+    ],
+    [
+      0.525,
+      0.62
+    ],
+    [
+      0.785,
+      0.62
+    ],
+    [
+      0.785,
+      0.09
+    ],
+    [
+      0.525,
+      0.09
+    ],
+    [
+      0.265,
+      0.09
+    ],
+    [
+      0.005,
+      0.09
+    ]
+  ],
+  "clock": "Schematic only; DST-aware local replanning; delivery endpoint uses zone calendar",
+  "protocol_lines": [
+    41,
+    43,
+    47,
+    67,
+    77
+  ]
+}

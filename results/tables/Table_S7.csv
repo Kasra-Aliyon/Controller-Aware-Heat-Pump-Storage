@@ -1,0 +1,505 @@
+Evaluation,Seed,Zone,Period,Output,Declared,Unavailable,Scored,Median error (%)
+Unseen zones,11,pooled,All test years,Annual saving,"72,000","1,998","70,002",2.7
+Unseen zones,11,pooled,All test years,Break-even tank capital,"72,000","1,998","70,002",5.0
+Unseen zones,11,pooled,Without 2022,Annual saving,"60,000","1,665","58,335",2.9
+Unseen zones,11,pooled,Without 2022,Break-even tank capital,"60,000","1,665","58,335",5.9
+Unseen zones,11,pooled,2019,Annual saving,"12,000",333,"11,667",4.1
+Unseen zones,11,pooled,2019,Break-even tank capital,"12,000",333,"11,667",12.9
+Unseen zones,11,pooled,2020,Annual saving,"12,000",333,"11,667",4.8
+Unseen zones,11,pooled,2020,Break-even tank capital,"12,000",333,"11,667",13.3
+Unseen zones,11,pooled,2021,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,11,pooled,2021,Break-even tank capital,"12,000",333,"11,667",3.4
+Unseen zones,11,pooled,2022,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,11,pooled,2022,Break-even tank capital,"12,000",333,"11,667",2.3
+Unseen zones,11,pooled,2023,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,11,pooled,2023,Break-even tank capital,"12,000",333,"11,667",3.4
+Unseen zones,11,pooled,2024,Annual saving,"12,000",333,"11,667",2.9
+Unseen zones,11,pooled,2024,Break-even tank capital,"12,000",333,"11,667",5.6
+Unseen zones,11,DE-LU,All test years,Annual saving,"12,000",336,"11,664",2.2
+Unseen zones,11,DE-LU,All test years,Break-even tank capital,"12,000",336,"11,664",4.0
+Unseen zones,11,DE-LU,Without 2022,Annual saving,"10,000",280,"9,720",2.6
+Unseen zones,11,DE-LU,Without 2022,Break-even tank capital,"10,000",280,"9,720",5.1
+Unseen zones,11,DE-LU,2019,Annual saving,"2,000",56,"1,944",5.6
+Unseen zones,11,DE-LU,2019,Break-even tank capital,"2,000",56,"1,944",17.3
+Unseen zones,11,DE-LU,2020,Annual saving,"2,000",56,"1,944",5.0
+Unseen zones,11,DE-LU,2020,Break-even tank capital,"2,000",56,"1,944",14.7
+Unseen zones,11,DE-LU,2021,Annual saving,"2,000",56,"1,944",1.5
+Unseen zones,11,DE-LU,2021,Break-even tank capital,"2,000",56,"1,944",2.4
+Unseen zones,11,DE-LU,2022,Annual saving,"2,000",56,"1,944",1.3
+Unseen zones,11,DE-LU,2022,Break-even tank capital,"2,000",56,"1,944",1.5
+Unseen zones,11,DE-LU,2023,Annual saving,"2,000",56,"1,944",1.4
+Unseen zones,11,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",2.2
+Unseen zones,11,DE-LU,2024,Annual saving,"2,000",56,"1,944",2.5
+Unseen zones,11,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",4.3
+Unseen zones,11,DK1,All test years,Annual saving,"12,000",354,"11,646",2.0
+Unseen zones,11,DK1,All test years,Break-even tank capital,"12,000",354,"11,646",3.7
+Unseen zones,11,DK1,Without 2022,Annual saving,"10,000",295,"9,705",2.3
+Unseen zones,11,DK1,Without 2022,Break-even tank capital,"10,000",295,"9,705",4.5
+Unseen zones,11,DK1,2019,Annual saving,"2,000",59,"1,941",2.6
+Unseen zones,11,DK1,2019,Break-even tank capital,"2,000",59,"1,941",8.2
+Unseen zones,11,DK1,2020,Annual saving,"2,000",59,"1,941",3.4
+Unseen zones,11,DK1,2020,Break-even tank capital,"2,000",59,"1,941",8.6
+Unseen zones,11,DK1,2021,Annual saving,"2,000",59,"1,941",1.6
+Unseen zones,11,DK1,2021,Break-even tank capital,"2,000",59,"1,941",2.9
+Unseen zones,11,DK1,2022,Annual saving,"2,000",59,"1,941",1.1
+Unseen zones,11,DK1,2022,Break-even tank capital,"2,000",59,"1,941",1.4
+Unseen zones,11,DK1,2023,Annual saving,"2,000",59,"1,941",1.8
+Unseen zones,11,DK1,2023,Break-even tank capital,"2,000",59,"1,941",3.0
+Unseen zones,11,DK1,2024,Annual saving,"2,000",59,"1,941",2.5
+Unseen zones,11,DK1,2024,Break-even tank capital,"2,000",59,"1,941",4.3
+Unseen zones,11,FI,All test years,Annual saving,"12,000",330,"11,670",3.5
+Unseen zones,11,FI,All test years,Break-even tank capital,"12,000",330,"11,670",7.2
+Unseen zones,11,FI,Without 2022,Annual saving,"10,000",275,"9,725",3.6
+Unseen zones,11,FI,Without 2022,Break-even tank capital,"10,000",275,"9,725",8.4
+Unseen zones,11,FI,2019,Annual saving,"2,000",55,"1,945",3.6
+Unseen zones,11,FI,2019,Break-even tank capital,"2,000",55,"1,945",11.4
+Unseen zones,11,FI,2020,Annual saving,"2,000",55,"1,945",4.6
+Unseen zones,11,FI,2020,Break-even tank capital,"2,000",55,"1,945",12.7
+Unseen zones,11,FI,2021,Annual saving,"2,000",55,"1,945",3.0
+Unseen zones,11,FI,2021,Break-even tank capital,"2,000",55,"1,945",5.6
+Unseen zones,11,FI,2022,Annual saving,"2,000",55,"1,945",3.0
+Unseen zones,11,FI,2022,Break-even tank capital,"2,000",55,"1,945",3.8
+Unseen zones,11,FI,2023,Annual saving,"2,000",55,"1,945",2.9
+Unseen zones,11,FI,2023,Break-even tank capital,"2,000",55,"1,945",6.6
+Unseen zones,11,FI,2024,Annual saving,"2,000",55,"1,945",4.4
+Unseen zones,11,FI,2024,Break-even tank capital,"2,000",55,"1,945",10.1
+Unseen zones,11,FR,All test years,Annual saving,"12,000",324,"11,676",2.8
+Unseen zones,11,FR,All test years,Break-even tank capital,"12,000",324,"11,676",5.1
+Unseen zones,11,FR,Without 2022,Annual saving,"10,000",270,"9,730",2.5
+Unseen zones,11,FR,Without 2022,Break-even tank capital,"10,000",270,"9,730",5.2
+Unseen zones,11,FR,2019,Annual saving,"2,000",54,"1,946",3.3
+Unseen zones,11,FR,2019,Break-even tank capital,"2,000",54,"1,946",10.4
+Unseen zones,11,FR,2020,Annual saving,"2,000",54,"1,946",4.9
+Unseen zones,11,FR,2020,Break-even tank capital,"2,000",54,"1,946",15.2
+Unseen zones,11,FR,2021,Annual saving,"2,000",54,"1,946",1.4
+Unseen zones,11,FR,2021,Break-even tank capital,"2,000",54,"1,946",2.3
+Unseen zones,11,FR,2022,Annual saving,"2,000",54,"1,946",4.0
+Unseen zones,11,FR,2022,Break-even tank capital,"2,000",54,"1,946",4.7
+Unseen zones,11,FR,2023,Annual saving,"2,000",54,"1,946",1.7
+Unseen zones,11,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.7
+Unseen zones,11,FR,2024,Annual saving,"2,000",54,"1,946",2.8
+Unseen zones,11,FR,2024,Break-even tank capital,"2,000",54,"1,946",5.9
+Unseen zones,11,NL,All test years,Annual saving,"12,000",318,"11,682",3.0
+Unseen zones,11,NL,All test years,Break-even tank capital,"12,000",318,"11,682",4.9
+Unseen zones,11,NL,Without 2022,Annual saving,"10,000",265,"9,735",3.5
+Unseen zones,11,NL,Without 2022,Break-even tank capital,"10,000",265,"9,735",6.4
+Unseen zones,11,NL,2019,Annual saving,"2,000",53,"1,947",6.4
+Unseen zones,11,NL,2019,Break-even tank capital,"2,000",53,"1,947",19.9
+Unseen zones,11,NL,2020,Annual saving,"2,000",53,"1,947",7.6
+Unseen zones,11,NL,2020,Break-even tank capital,"2,000",53,"1,947",23.3
+Unseen zones,11,NL,2021,Annual saving,"2,000",53,"1,947",2.2
+Unseen zones,11,NL,2021,Break-even tank capital,"2,000",53,"1,947",3.5
+Unseen zones,11,NL,2022,Annual saving,"2,000",53,"1,947",1.5
+Unseen zones,11,NL,2022,Break-even tank capital,"2,000",53,"1,947",1.8
+Unseen zones,11,NL,2023,Annual saving,"2,000",53,"1,947",2.1
+Unseen zones,11,NL,2023,Break-even tank capital,"2,000",53,"1,947",3.4
+Unseen zones,11,NL,2024,Annual saving,"2,000",53,"1,947",2.5
+Unseen zones,11,NL,2024,Break-even tank capital,"2,000",53,"1,947",4.5
+Unseen zones,11,SE4,All test years,Annual saving,"12,000",336,"11,664",2.7
+Unseen zones,11,SE4,All test years,Break-even tank capital,"12,000",336,"11,664",5.2
+Unseen zones,11,SE4,Without 2022,Annual saving,"10,000",280,"9,720",3.0
+Unseen zones,11,SE4,Without 2022,Break-even tank capital,"10,000",280,"9,720",6.3
+Unseen zones,11,SE4,2019,Annual saving,"2,000",56,"1,944",4.3
+Unseen zones,11,SE4,2019,Break-even tank capital,"2,000",56,"1,944",14.0
+Unseen zones,11,SE4,2020,Annual saving,"2,000",56,"1,944",3.5
+Unseen zones,11,SE4,2020,Break-even tank capital,"2,000",56,"1,944",9.6
+Unseen zones,11,SE4,2021,Annual saving,"2,000",56,"1,944",2.4
+Unseen zones,11,SE4,2021,Break-even tank capital,"2,000",56,"1,944",4.4
+Unseen zones,11,SE4,2022,Annual saving,"2,000",56,"1,944",1.7
+Unseen zones,11,SE4,2022,Break-even tank capital,"2,000",56,"1,944",2.2
+Unseen zones,11,SE4,2023,Annual saving,"2,000",56,"1,944",2.1
+Unseen zones,11,SE4,2023,Break-even tank capital,"2,000",56,"1,944",4.0
+Unseen zones,11,SE4,2024,Annual saving,"2,000",56,"1,944",3.5
+Unseen zones,11,SE4,2024,Break-even tank capital,"2,000",56,"1,944",7.2
+Unseen zones,23,pooled,All test years,Annual saving,"72,000","1,998","70,002",2.8
+Unseen zones,23,pooled,All test years,Break-even tank capital,"72,000","1,998","70,002",5.2
+Unseen zones,23,pooled,Without 2022,Annual saving,"60,000","1,665","58,335",2.9
+Unseen zones,23,pooled,Without 2022,Break-even tank capital,"60,000","1,665","58,335",6.2
+Unseen zones,23,pooled,2019,Annual saving,"12,000",333,"11,667",3.3
+Unseen zones,23,pooled,2019,Break-even tank capital,"12,000",333,"11,667",10.8
+Unseen zones,23,pooled,2020,Annual saving,"12,000",333,"11,667",4.5
+Unseen zones,23,pooled,2020,Break-even tank capital,"12,000",333,"11,667",13.2
+Unseen zones,23,pooled,2021,Annual saving,"12,000",333,"11,667",2.2
+Unseen zones,23,pooled,2021,Break-even tank capital,"12,000",333,"11,667",3.8
+Unseen zones,23,pooled,2022,Annual saving,"12,000",333,"11,667",1.8
+Unseen zones,23,pooled,2022,Break-even tank capital,"12,000",333,"11,667",2.2
+Unseen zones,23,pooled,2023,Annual saving,"12,000",333,"11,667",2.2
+Unseen zones,23,pooled,2023,Break-even tank capital,"12,000",333,"11,667",4.0
+Unseen zones,23,pooled,2024,Annual saving,"12,000",333,"11,667",3.3
+Unseen zones,23,pooled,2024,Break-even tank capital,"12,000",333,"11,667",6.3
+Unseen zones,23,DE-LU,All test years,Annual saving,"12,000",336,"11,664",2.5
+Unseen zones,23,DE-LU,All test years,Break-even tank capital,"12,000",336,"11,664",4.8
+Unseen zones,23,DE-LU,Without 2022,Annual saving,"10,000",280,"9,720",2.9
+Unseen zones,23,DE-LU,Without 2022,Break-even tank capital,"10,000",280,"9,720",6.1
+Unseen zones,23,DE-LU,2019,Annual saving,"2,000",56,"1,944",3.3
+Unseen zones,23,DE-LU,2019,Break-even tank capital,"2,000",56,"1,944",11.6
+Unseen zones,23,DE-LU,2020,Annual saving,"2,000",56,"1,944",4.3
+Unseen zones,23,DE-LU,2020,Break-even tank capital,"2,000",56,"1,944",14.8
+Unseen zones,23,DE-LU,2021,Annual saving,"2,000",56,"1,944",1.8
+Unseen zones,23,DE-LU,2021,Break-even tank capital,"2,000",56,"1,944",3.0
+Unseen zones,23,DE-LU,2022,Annual saving,"2,000",56,"1,944",1.3
+Unseen zones,23,DE-LU,2022,Break-even tank capital,"2,000",56,"1,944",1.5
+Unseen zones,23,DE-LU,2023,Annual saving,"2,000",56,"1,944",2.2
+Unseen zones,23,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",3.7
+Unseen zones,23,DE-LU,2024,Annual saving,"2,000",56,"1,944",4.1
+Unseen zones,23,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",6.9
+Unseen zones,23,DK1,All test years,Annual saving,"12,000",354,"11,646",3.0
+Unseen zones,23,DK1,All test years,Break-even tank capital,"12,000",354,"11,646",5.5
+Unseen zones,23,DK1,Without 2022,Annual saving,"10,000",295,"9,705",3.6
+Unseen zones,23,DK1,Without 2022,Break-even tank capital,"10,000",295,"9,705",7.0
+Unseen zones,23,DK1,2019,Annual saving,"2,000",59,"1,941",3.6
+Unseen zones,23,DK1,2019,Break-even tank capital,"2,000",59,"1,941",11.8
+Unseen zones,23,DK1,2020,Annual saving,"2,000",59,"1,941",6.2
+Unseen zones,23,DK1,2020,Break-even tank capital,"2,000",59,"1,941",16.6
+Unseen zones,23,DK1,2021,Annual saving,"2,000",59,"1,941",2.2
+Unseen zones,23,DK1,2021,Break-even tank capital,"2,000",59,"1,941",3.8
+Unseen zones,23,DK1,2022,Annual saving,"2,000",59,"1,941",1.0
+Unseen zones,23,DK1,2022,Break-even tank capital,"2,000",59,"1,941",1.2
+Unseen zones,23,DK1,2023,Annual saving,"2,000",59,"1,941",2.9
+Unseen zones,23,DK1,2023,Break-even tank capital,"2,000",59,"1,941",4.8
+Unseen zones,23,DK1,2024,Annual saving,"2,000",59,"1,941",4.6
+Unseen zones,23,DK1,2024,Break-even tank capital,"2,000",59,"1,941",8.0
+Unseen zones,23,FI,All test years,Annual saving,"12,000",330,"11,670",3.3
+Unseen zones,23,FI,All test years,Break-even tank capital,"12,000",330,"11,670",6.8
+Unseen zones,23,FI,Without 2022,Annual saving,"10,000",275,"9,725",3.1
+Unseen zones,23,FI,Without 2022,Break-even tank capital,"10,000",275,"9,725",7.4
+Unseen zones,23,FI,2019,Annual saving,"2,000",55,"1,945",2.3
+Unseen zones,23,FI,2019,Break-even tank capital,"2,000",55,"1,945",7.3
+Unseen zones,23,FI,2020,Annual saving,"2,000",55,"1,945",3.5
+Unseen zones,23,FI,2020,Break-even tank capital,"2,000",55,"1,945",9.7
+Unseen zones,23,FI,2021,Annual saving,"2,000",55,"1,945",3.1
+Unseen zones,23,FI,2021,Break-even tank capital,"2,000",55,"1,945",5.7
+Unseen zones,23,FI,2022,Annual saving,"2,000",55,"1,945",4.1
+Unseen zones,23,FI,2022,Break-even tank capital,"2,000",55,"1,945",5.0
+Unseen zones,23,FI,2023,Annual saving,"2,000",55,"1,945",3.1
+Unseen zones,23,FI,2023,Break-even tank capital,"2,000",55,"1,945",6.8
+Unseen zones,23,FI,2024,Annual saving,"2,000",55,"1,945",3.9
+Unseen zones,23,FI,2024,Break-even tank capital,"2,000",55,"1,945",9.2
+Unseen zones,23,FR,All test years,Annual saving,"12,000",324,"11,676",2.9
+Unseen zones,23,FR,All test years,Break-even tank capital,"12,000",324,"11,676",5.3
+Unseen zones,23,FR,Without 2022,Annual saving,"10,000",270,"9,730",2.7
+Unseen zones,23,FR,Without 2022,Break-even tank capital,"10,000",270,"9,730",5.5
+Unseen zones,23,FR,2019,Annual saving,"2,000",54,"1,946",3.8
+Unseen zones,23,FR,2019,Break-even tank capital,"2,000",54,"1,946",12.0
+Unseen zones,23,FR,2020,Annual saving,"2,000",54,"1,946",5.4
+Unseen zones,23,FR,2020,Break-even tank capital,"2,000",54,"1,946",15.5
+Unseen zones,23,FR,2021,Annual saving,"2,000",54,"1,946",2.2
+Unseen zones,23,FR,2021,Break-even tank capital,"2,000",54,"1,946",3.6
+Unseen zones,23,FR,2022,Annual saving,"2,000",54,"1,946",4.3
+Unseen zones,23,FR,2022,Break-even tank capital,"2,000",54,"1,946",5.0
+Unseen zones,23,FR,2023,Annual saving,"2,000",54,"1,946",1.5
+Unseen zones,23,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.3
+Unseen zones,23,FR,2024,Annual saving,"2,000",54,"1,946",1.9
+Unseen zones,23,FR,2024,Break-even tank capital,"2,000",54,"1,946",4.3
+Unseen zones,23,NL,All test years,Annual saving,"12,000",318,"11,682",2.6
+Unseen zones,23,NL,All test years,Break-even tank capital,"12,000",318,"11,682",4.4
+Unseen zones,23,NL,Without 2022,Annual saving,"10,000",265,"9,735",2.9
+Unseen zones,23,NL,Without 2022,Break-even tank capital,"10,000",265,"9,735",5.6
+Unseen zones,23,NL,2019,Annual saving,"2,000",53,"1,947",5.2
+Unseen zones,23,NL,2019,Break-even tank capital,"2,000",53,"1,947",16.4
+Unseen zones,23,NL,2020,Annual saving,"2,000",53,"1,947",4.9
+Unseen zones,23,NL,2020,Break-even tank capital,"2,000",53,"1,947",16.2
+Unseen zones,23,NL,2021,Annual saving,"2,000",53,"1,947",1.6
+Unseen zones,23,NL,2021,Break-even tank capital,"2,000",53,"1,947",2.8
+Unseen zones,23,NL,2022,Annual saving,"2,000",53,"1,947",1.6
+Unseen zones,23,NL,2022,Break-even tank capital,"2,000",53,"1,947",1.9
+Unseen zones,23,NL,2023,Annual saving,"2,000",53,"1,947",2.5
+Unseen zones,23,NL,2023,Break-even tank capital,"2,000",53,"1,947",4.1
+Unseen zones,23,NL,2024,Annual saving,"2,000",53,"1,947",2.3
+Unseen zones,23,NL,2024,Break-even tank capital,"2,000",53,"1,947",4.0
+Unseen zones,23,SE4,All test years,Annual saving,"12,000",336,"11,664",2.3
+Unseen zones,23,SE4,All test years,Break-even tank capital,"12,000",336,"11,664",4.5
+Unseen zones,23,SE4,Without 2022,Annual saving,"10,000",280,"9,720",2.5
+Unseen zones,23,SE4,Without 2022,Break-even tank capital,"10,000",280,"9,720",5.5
+Unseen zones,23,SE4,2019,Annual saving,"2,000",56,"1,944",2.4
+Unseen zones,23,SE4,2019,Break-even tank capital,"2,000",56,"1,944",7.5
+Unseen zones,23,SE4,2020,Annual saving,"2,000",56,"1,944",3.2
+Unseen zones,23,SE4,2020,Break-even tank capital,"2,000",56,"1,944",8.5
+Unseen zones,23,SE4,2021,Annual saving,"2,000",56,"1,944",2.4
+Unseen zones,23,SE4,2021,Break-even tank capital,"2,000",56,"1,944",4.4
+Unseen zones,23,SE4,2022,Annual saving,"2,000",56,"1,944",1.4
+Unseen zones,23,SE4,2022,Break-even tank capital,"2,000",56,"1,944",1.8
+Unseen zones,23,SE4,2023,Annual saving,"2,000",56,"1,944",1.6
+Unseen zones,23,SE4,2023,Break-even tank capital,"2,000",56,"1,944",3.2
+Unseen zones,23,SE4,2024,Annual saving,"2,000",56,"1,944",3.2
+Unseen zones,23,SE4,2024,Break-even tank capital,"2,000",56,"1,944",6.6
+Unseen zones,47,pooled,All test years,Annual saving,"72,000","1,998","70,002",2.6
+Unseen zones,47,pooled,All test years,Break-even tank capital,"72,000","1,998","70,002",4.9
+Unseen zones,47,pooled,Without 2022,Annual saving,"60,000","1,665","58,335",2.7
+Unseen zones,47,pooled,Without 2022,Break-even tank capital,"60,000","1,665","58,335",5.7
+Unseen zones,47,pooled,2019,Annual saving,"12,000",333,"11,667",3.1
+Unseen zones,47,pooled,2019,Break-even tank capital,"12,000",333,"11,667",10.1
+Unseen zones,47,pooled,2020,Annual saving,"12,000",333,"11,667",4.0
+Unseen zones,47,pooled,2020,Break-even tank capital,"12,000",333,"11,667",11.7
+Unseen zones,47,pooled,2021,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,47,pooled,2021,Break-even tank capital,"12,000",333,"11,667",3.4
+Unseen zones,47,pooled,2022,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,47,pooled,2022,Break-even tank capital,"12,000",333,"11,667",2.4
+Unseen zones,47,pooled,2023,Annual saving,"12,000",333,"11,667",1.9
+Unseen zones,47,pooled,2023,Break-even tank capital,"12,000",333,"11,667",3.4
+Unseen zones,47,pooled,2024,Annual saving,"12,000",333,"11,667",3.2
+Unseen zones,47,pooled,2024,Break-even tank capital,"12,000",333,"11,667",6.1
+Unseen zones,47,DE-LU,All test years,Annual saving,"12,000",336,"11,664",1.8
+Unseen zones,47,DE-LU,All test years,Break-even tank capital,"12,000",336,"11,664",3.3
+Unseen zones,47,DE-LU,Without 2022,Annual saving,"10,000",280,"9,720",2.0
+Unseen zones,47,DE-LU,Without 2022,Break-even tank capital,"10,000",280,"9,720",4.1
+Unseen zones,47,DE-LU,2019,Annual saving,"2,000",56,"1,944",2.8
+Unseen zones,47,DE-LU,2019,Break-even tank capital,"2,000",56,"1,944",9.3
+Unseen zones,47,DE-LU,2020,Annual saving,"2,000",56,"1,944",3.3
+Unseen zones,47,DE-LU,2020,Break-even tank capital,"2,000",56,"1,944",10.1
+Unseen zones,47,DE-LU,2021,Annual saving,"2,000",56,"1,944",1.2
+Unseen zones,47,DE-LU,2021,Break-even tank capital,"2,000",56,"1,944",2.0
+Unseen zones,47,DE-LU,2022,Annual saving,"2,000",56,"1,944",1.2
+Unseen zones,47,DE-LU,2022,Break-even tank capital,"2,000",56,"1,944",1.5
+Unseen zones,47,DE-LU,2023,Annual saving,"2,000",56,"1,944",1.4
+Unseen zones,47,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",2.3
+Unseen zones,47,DE-LU,2024,Annual saving,"2,000",56,"1,944",2.3
+Unseen zones,47,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",3.9
+Unseen zones,47,DK1,All test years,Annual saving,"12,000",354,"11,646",2.4
+Unseen zones,47,DK1,All test years,Break-even tank capital,"12,000",354,"11,646",4.4
+Unseen zones,47,DK1,Without 2022,Annual saving,"10,000",295,"9,705",2.7
+Unseen zones,47,DK1,Without 2022,Break-even tank capital,"10,000",295,"9,705",5.4
+Unseen zones,47,DK1,2019,Annual saving,"2,000",59,"1,941",2.8
+Unseen zones,47,DK1,2019,Break-even tank capital,"2,000",59,"1,941",9.0
+Unseen zones,47,DK1,2020,Annual saving,"2,000",59,"1,941",3.4
+Unseen zones,47,DK1,2020,Break-even tank capital,"2,000",59,"1,941",9.4
+Unseen zones,47,DK1,2021,Annual saving,"2,000",59,"1,941",1.7
+Unseen zones,47,DK1,2021,Break-even tank capital,"2,000",59,"1,941",3.0
+Unseen zones,47,DK1,2022,Annual saving,"2,000",59,"1,941",1.3
+Unseen zones,47,DK1,2022,Break-even tank capital,"2,000",59,"1,941",1.5
+Unseen zones,47,DK1,2023,Annual saving,"2,000",59,"1,941",2.2
+Unseen zones,47,DK1,2023,Break-even tank capital,"2,000",59,"1,941",3.8
+Unseen zones,47,DK1,2024,Annual saving,"2,000",59,"1,941",3.7
+Unseen zones,47,DK1,2024,Break-even tank capital,"2,000",59,"1,941",6.6
+Unseen zones,47,FI,All test years,Annual saving,"12,000",330,"11,670",3.8
+Unseen zones,47,FI,All test years,Break-even tank capital,"12,000",330,"11,670",7.8
+Unseen zones,47,FI,Without 2022,Annual saving,"10,000",275,"9,725",3.9
+Unseen zones,47,FI,Without 2022,Break-even tank capital,"10,000",275,"9,725",9.2
+Unseen zones,47,FI,2019,Annual saving,"2,000",55,"1,945",3.7
+Unseen zones,47,FI,2019,Break-even tank capital,"2,000",55,"1,945",11.7
+Unseen zones,47,FI,2020,Annual saving,"2,000",55,"1,945",5.2
+Unseen zones,47,FI,2020,Break-even tank capital,"2,000",55,"1,945",15.3
+Unseen zones,47,FI,2021,Annual saving,"2,000",55,"1,945",3.2
+Unseen zones,47,FI,2021,Break-even tank capital,"2,000",55,"1,945",6.0
+Unseen zones,47,FI,2022,Annual saving,"2,000",55,"1,945",3.5
+Unseen zones,47,FI,2022,Break-even tank capital,"2,000",55,"1,945",4.4
+Unseen zones,47,FI,2023,Annual saving,"2,000",55,"1,945",3.3
+Unseen zones,47,FI,2023,Break-even tank capital,"2,000",55,"1,945",7.4
+Unseen zones,47,FI,2024,Annual saving,"2,000",55,"1,945",4.6
+Unseen zones,47,FI,2024,Break-even tank capital,"2,000",55,"1,945",10.4
+Unseen zones,47,FR,All test years,Annual saving,"12,000",324,"11,676",2.7
+Unseen zones,47,FR,All test years,Break-even tank capital,"12,000",324,"11,676",5.0
+Unseen zones,47,FR,Without 2022,Annual saving,"10,000",270,"9,730",2.3
+Unseen zones,47,FR,Without 2022,Break-even tank capital,"10,000",270,"9,730",4.6
+Unseen zones,47,FR,2019,Annual saving,"2,000",54,"1,946",2.8
+Unseen zones,47,FR,2019,Break-even tank capital,"2,000",54,"1,946",9.4
+Unseen zones,47,FR,2020,Annual saving,"2,000",54,"1,946",4.6
+Unseen zones,47,FR,2020,Break-even tank capital,"2,000",54,"1,946",14.7
+Unseen zones,47,FR,2021,Annual saving,"2,000",54,"1,946",1.8
+Unseen zones,47,FR,2021,Break-even tank capital,"2,000",54,"1,946",2.9
+Unseen zones,47,FR,2022,Annual saving,"2,000",54,"1,946",5.1
+Unseen zones,47,FR,2022,Break-even tank capital,"2,000",54,"1,946",6.0
+Unseen zones,47,FR,2023,Annual saving,"2,000",54,"1,946",1.3
+Unseen zones,47,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.3
+Unseen zones,47,FR,2024,Annual saving,"2,000",54,"1,946",2.4
+Unseen zones,47,FR,2024,Break-even tank capital,"2,000",54,"1,946",4.9
+Unseen zones,47,NL,All test years,Annual saving,"12,000",318,"11,682",2.5
+Unseen zones,47,NL,All test years,Break-even tank capital,"12,000",318,"11,682",4.3
+Unseen zones,47,NL,Without 2022,Annual saving,"10,000",265,"9,735",2.8
+Unseen zones,47,NL,Without 2022,Break-even tank capital,"10,000",265,"9,735",5.5
+Unseen zones,47,NL,2019,Annual saving,"2,000",53,"1,947",4.2
+Unseen zones,47,NL,2019,Break-even tank capital,"2,000",53,"1,947",13.3
+Unseen zones,47,NL,2020,Annual saving,"2,000",53,"1,947",4.7
+Unseen zones,47,NL,2020,Break-even tank capital,"2,000",53,"1,947",15.0
+Unseen zones,47,NL,2021,Annual saving,"2,000",53,"1,947",1.7
+Unseen zones,47,NL,2021,Break-even tank capital,"2,000",53,"1,947",2.8
+Unseen zones,47,NL,2022,Annual saving,"2,000",53,"1,947",1.6
+Unseen zones,47,NL,2022,Break-even tank capital,"2,000",53,"1,947",1.9
+Unseen zones,47,NL,2023,Annual saving,"2,000",53,"1,947",2.1
+Unseen zones,47,NL,2023,Break-even tank capital,"2,000",53,"1,947",3.5
+Unseen zones,47,NL,2024,Annual saving,"2,000",53,"1,947",2.3
+Unseen zones,47,NL,2024,Break-even tank capital,"2,000",53,"1,947",3.9
+Unseen zones,47,SE4,All test years,Annual saving,"12,000",336,"11,664",2.5
+Unseen zones,47,SE4,All test years,Break-even tank capital,"12,000",336,"11,664",5.1
+Unseen zones,47,SE4,Without 2022,Annual saving,"10,000",280,"9,720",2.8
+Unseen zones,47,SE4,Without 2022,Break-even tank capital,"10,000",280,"9,720",6.3
+Unseen zones,47,SE4,2019,Annual saving,"2,000",56,"1,944",2.5
+Unseen zones,47,SE4,2019,Break-even tank capital,"2,000",56,"1,944",8.0
+Unseen zones,47,SE4,2020,Annual saving,"2,000",56,"1,944",3.0
+Unseen zones,47,SE4,2020,Break-even tank capital,"2,000",56,"1,944",8.3
+Unseen zones,47,SE4,2021,Annual saving,"2,000",56,"1,944",2.7
+Unseen zones,47,SE4,2021,Break-even tank capital,"2,000",56,"1,944",4.8
+Unseen zones,47,SE4,2022,Annual saving,"2,000",56,"1,944",1.5
+Unseen zones,47,SE4,2022,Break-even tank capital,"2,000",56,"1,944",1.9
+Unseen zones,47,SE4,2023,Annual saving,"2,000",56,"1,944",2.0
+Unseen zones,47,SE4,2023,Break-even tank capital,"2,000",56,"1,944",3.7
+Unseen zones,47,SE4,2024,Annual saving,"2,000",56,"1,944",4.5
+Unseen zones,47,SE4,2024,Break-even tank capital,"2,000",56,"1,944",9.3
+Unseen years,11,pooled,All test years,Annual saving,"24,000",666,"23,334",3.1
+Unseen years,11,pooled,All test years,Break-even tank capital,"24,000",666,"23,334",5.8
+Unseen years,11,pooled,Without 2022,Annual saving,"24,000",666,"23,334",3.1
+Unseen years,11,pooled,Without 2022,Break-even tank capital,"24,000",666,"23,334",5.8
+Unseen years,11,pooled,2023,Annual saving,"12,000",333,"11,667",2.2
+Unseen years,11,pooled,2023,Break-even tank capital,"12,000",333,"11,667",4.0
+Unseen years,11,pooled,2024,Annual saving,"12,000",333,"11,667",4.5
+Unseen years,11,pooled,2024,Break-even tank capital,"12,000",333,"11,667",8.6
+Unseen years,11,DE-LU,All test years,Annual saving,"4,000",112,"3,888",3.1
+Unseen years,11,DE-LU,All test years,Break-even tank capital,"4,000",112,"3,888",5.2
+Unseen years,11,DE-LU,Without 2022,Annual saving,"4,000",112,"3,888",3.1
+Unseen years,11,DE-LU,Without 2022,Break-even tank capital,"4,000",112,"3,888",5.2
+Unseen years,11,DE-LU,2023,Annual saving,"2,000",56,"1,944",2.0
+Unseen years,11,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",3.3
+Unseen years,11,DE-LU,2024,Annual saving,"2,000",56,"1,944",4.9
+Unseen years,11,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",8.4
+Unseen years,11,DK1,All test years,Annual saving,"4,000",118,"3,882",3.7
+Unseen years,11,DK1,All test years,Break-even tank capital,"4,000",118,"3,882",6.5
+Unseen years,11,DK1,Without 2022,Annual saving,"4,000",118,"3,882",3.7
+Unseen years,11,DK1,Without 2022,Break-even tank capital,"4,000",118,"3,882",6.5
+Unseen years,11,DK1,2023,Annual saving,"2,000",59,"1,941",2.6
+Unseen years,11,DK1,2023,Break-even tank capital,"2,000",59,"1,941",4.4
+Unseen years,11,DK1,2024,Annual saving,"2,000",59,"1,941",5.3
+Unseen years,11,DK1,2024,Break-even tank capital,"2,000",59,"1,941",9.4
+Unseen years,11,FI,All test years,Annual saving,"4,000",110,"3,890",3.4
+Unseen years,11,FI,All test years,Break-even tank capital,"4,000",110,"3,890",7.5
+Unseen years,11,FI,Without 2022,Annual saving,"4,000",110,"3,890",3.4
+Unseen years,11,FI,Without 2022,Break-even tank capital,"4,000",110,"3,890",7.5
+Unseen years,11,FI,2023,Annual saving,"2,000",55,"1,945",2.6
+Unseen years,11,FI,2023,Break-even tank capital,"2,000",55,"1,945",5.6
+Unseen years,11,FI,2024,Annual saving,"2,000",55,"1,945",4.9
+Unseen years,11,FI,2024,Break-even tank capital,"2,000",55,"1,945",10.5
+Unseen years,11,FR,All test years,Annual saving,"4,000",108,"3,892",1.9
+Unseen years,11,FR,All test years,Break-even tank capital,"4,000",108,"3,892",3.4
+Unseen years,11,FR,Without 2022,Annual saving,"4,000",108,"3,892",1.9
+Unseen years,11,FR,Without 2022,Break-even tank capital,"4,000",108,"3,892",3.4
+Unseen years,11,FR,2023,Annual saving,"2,000",54,"1,946",1.5
+Unseen years,11,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.4
+Unseen years,11,FR,2024,Annual saving,"2,000",54,"1,946",2.3
+Unseen years,11,FR,2024,Break-even tank capital,"2,000",54,"1,946",4.9
+Unseen years,11,NL,All test years,Annual saving,"4,000",106,"3,894",3.3
+Unseen years,11,NL,All test years,Break-even tank capital,"4,000",106,"3,894",5.5
+Unseen years,11,NL,Without 2022,Annual saving,"4,000",106,"3,894",3.3
+Unseen years,11,NL,Without 2022,Break-even tank capital,"4,000",106,"3,894",5.5
+Unseen years,11,NL,2023,Annual saving,"2,000",53,"1,947",2.5
+Unseen years,11,NL,2023,Break-even tank capital,"2,000",53,"1,947",4.4
+Unseen years,11,NL,2024,Annual saving,"2,000",53,"1,947",4.3
+Unseen years,11,NL,2024,Break-even tank capital,"2,000",53,"1,947",7.6
+Unseen years,11,SE4,All test years,Annual saving,"4,000",112,"3,888",3.8
+Unseen years,11,SE4,All test years,Break-even tank capital,"4,000",112,"3,888",7.7
+Unseen years,11,SE4,Without 2022,Annual saving,"4,000",112,"3,888",3.8
+Unseen years,11,SE4,Without 2022,Break-even tank capital,"4,000",112,"3,888",7.7
+Unseen years,11,SE4,2023,Annual saving,"2,000",56,"1,944",2.5
+Unseen years,11,SE4,2023,Break-even tank capital,"2,000",56,"1,944",4.8
+Unseen years,11,SE4,2024,Annual saving,"2,000",56,"1,944",6.4
+Unseen years,11,SE4,2024,Break-even tank capital,"2,000",56,"1,944",13.0
+Unseen years,23,pooled,All test years,Annual saving,"24,000",666,"23,334",3.2
+Unseen years,23,pooled,All test years,Break-even tank capital,"24,000",666,"23,334",6.0
+Unseen years,23,pooled,Without 2022,Annual saving,"24,000",666,"23,334",3.2
+Unseen years,23,pooled,Without 2022,Break-even tank capital,"24,000",666,"23,334",6.0
+Unseen years,23,pooled,2023,Annual saving,"12,000",333,"11,667",2.2
+Unseen years,23,pooled,2023,Break-even tank capital,"12,000",333,"11,667",3.9
+Unseen years,23,pooled,2024,Annual saving,"12,000",333,"11,667",4.6
+Unseen years,23,pooled,2024,Break-even tank capital,"12,000",333,"11,667",9.0
+Unseen years,23,DE-LU,All test years,Annual saving,"4,000",112,"3,888",3.4
+Unseen years,23,DE-LU,All test years,Break-even tank capital,"4,000",112,"3,888",5.8
+Unseen years,23,DE-LU,Without 2022,Annual saving,"4,000",112,"3,888",3.4
+Unseen years,23,DE-LU,Without 2022,Break-even tank capital,"4,000",112,"3,888",5.8
+Unseen years,23,DE-LU,2023,Annual saving,"2,000",56,"1,944",2.0
+Unseen years,23,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",3.5
+Unseen years,23,DE-LU,2024,Annual saving,"2,000",56,"1,944",5.3
+Unseen years,23,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",8.9
+Unseen years,23,DK1,All test years,Annual saving,"4,000",118,"3,882",4.1
+Unseen years,23,DK1,All test years,Break-even tank capital,"4,000",118,"3,882",7.2
+Unseen years,23,DK1,Without 2022,Annual saving,"4,000",118,"3,882",4.1
+Unseen years,23,DK1,Without 2022,Break-even tank capital,"4,000",118,"3,882",7.2
+Unseen years,23,DK1,2023,Annual saving,"2,000",59,"1,941",3.0
+Unseen years,23,DK1,2023,Break-even tank capital,"2,000",59,"1,941",5.1
+Unseen years,23,DK1,2024,Annual saving,"2,000",59,"1,941",5.5
+Unseen years,23,DK1,2024,Break-even tank capital,"2,000",59,"1,941",10.0
+Unseen years,23,FI,All test years,Annual saving,"4,000",110,"3,890",3.1
+Unseen years,23,FI,All test years,Break-even tank capital,"4,000",110,"3,890",6.4
+Unseen years,23,FI,Without 2022,Annual saving,"4,000",110,"3,890",3.1
+Unseen years,23,FI,Without 2022,Break-even tank capital,"4,000",110,"3,890",6.4
+Unseen years,23,FI,2023,Annual saving,"2,000",55,"1,945",2.1
+Unseen years,23,FI,2023,Break-even tank capital,"2,000",55,"1,945",4.3
+Unseen years,23,FI,2024,Annual saving,"2,000",55,"1,945",4.4
+Unseen years,23,FI,2024,Break-even tank capital,"2,000",55,"1,945",9.7
+Unseen years,23,FR,All test years,Annual saving,"4,000",108,"3,892",2.0
+Unseen years,23,FR,All test years,Break-even tank capital,"4,000",108,"3,892",3.8
+Unseen years,23,FR,Without 2022,Annual saving,"4,000",108,"3,892",2.0
+Unseen years,23,FR,Without 2022,Break-even tank capital,"4,000",108,"3,892",3.8
+Unseen years,23,FR,2023,Annual saving,"2,000",54,"1,946",1.5
+Unseen years,23,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.5
+Unseen years,23,FR,2024,Annual saving,"2,000",54,"1,946",2.7
+Unseen years,23,FR,2024,Break-even tank capital,"2,000",54,"1,946",6.1
+Unseen years,23,NL,All test years,Annual saving,"4,000",106,"3,894",3.3
+Unseen years,23,NL,All test years,Break-even tank capital,"4,000",106,"3,894",5.7
+Unseen years,23,NL,Without 2022,Annual saving,"4,000",106,"3,894",3.3
+Unseen years,23,NL,Without 2022,Break-even tank capital,"4,000",106,"3,894",5.7
+Unseen years,23,NL,2023,Annual saving,"2,000",53,"1,947",2.5
+Unseen years,23,NL,2023,Break-even tank capital,"2,000",53,"1,947",4.2
+Unseen years,23,NL,2024,Annual saving,"2,000",53,"1,947",4.5
+Unseen years,23,NL,2024,Break-even tank capital,"2,000",53,"1,947",7.7
+Unseen years,23,SE4,All test years,Annual saving,"4,000",112,"3,888",3.8
+Unseen years,23,SE4,All test years,Break-even tank capital,"4,000",112,"3,888",7.7
+Unseen years,23,SE4,Without 2022,Annual saving,"4,000",112,"3,888",3.8
+Unseen years,23,SE4,Without 2022,Break-even tank capital,"4,000",112,"3,888",7.7
+Unseen years,23,SE4,2023,Annual saving,"2,000",56,"1,944",2.4
+Unseen years,23,SE4,2023,Break-even tank capital,"2,000",56,"1,944",4.4
+Unseen years,23,SE4,2024,Annual saving,"2,000",56,"1,944",6.5
+Unseen years,23,SE4,2024,Break-even tank capital,"2,000",56,"1,944",13.1
+Unseen years,47,pooled,All test years,Annual saving,"24,000",666,"23,334",3.3
+Unseen years,47,pooled,All test years,Break-even tank capital,"24,000",666,"23,334",6.2
+Unseen years,47,pooled,Without 2022,Annual saving,"24,000",666,"23,334",3.3
+Unseen years,47,pooled,Without 2022,Break-even tank capital,"24,000",666,"23,334",6.2
+Unseen years,47,pooled,2023,Annual saving,"12,000",333,"11,667",2.5
+Unseen years,47,pooled,2023,Break-even tank capital,"12,000",333,"11,667",4.5
+Unseen years,47,pooled,2024,Annual saving,"12,000",333,"11,667",4.5
+Unseen years,47,pooled,2024,Break-even tank capital,"12,000",333,"11,667",9.0
+Unseen years,47,DE-LU,All test years,Annual saving,"4,000",112,"3,888",3.3
+Unseen years,47,DE-LU,All test years,Break-even tank capital,"4,000",112,"3,888",5.7
+Unseen years,47,DE-LU,Without 2022,Annual saving,"4,000",112,"3,888",3.3
+Unseen years,47,DE-LU,Without 2022,Break-even tank capital,"4,000",112,"3,888",5.7
+Unseen years,47,DE-LU,2023,Annual saving,"2,000",56,"1,944",2.4
+Unseen years,47,DE-LU,2023,Break-even tank capital,"2,000",56,"1,944",4.1
+Unseen years,47,DE-LU,2024,Annual saving,"2,000",56,"1,944",5.1
+Unseen years,47,DE-LU,2024,Break-even tank capital,"2,000",56,"1,944",8.5
+Unseen years,47,DK1,All test years,Annual saving,"4,000",118,"3,882",4.0
+Unseen years,47,DK1,All test years,Break-even tank capital,"4,000",118,"3,882",7.1
+Unseen years,47,DK1,Without 2022,Annual saving,"4,000",118,"3,882",4.0
+Unseen years,47,DK1,Without 2022,Break-even tank capital,"4,000",118,"3,882",7.1
+Unseen years,47,DK1,2023,Annual saving,"2,000",59,"1,941",3.2
+Unseen years,47,DK1,2023,Break-even tank capital,"2,000",59,"1,941",5.4
+Unseen years,47,DK1,2024,Annual saving,"2,000",59,"1,941",5.4
+Unseen years,47,DK1,2024,Break-even tank capital,"2,000",59,"1,941",9.5
+Unseen years,47,FI,All test years,Annual saving,"4,000",110,"3,890",3.1
+Unseen years,47,FI,All test years,Break-even tank capital,"4,000",110,"3,890",6.8
+Unseen years,47,FI,Without 2022,Annual saving,"4,000",110,"3,890",3.1
+Unseen years,47,FI,Without 2022,Break-even tank capital,"4,000",110,"3,890",6.8
+Unseen years,47,FI,2023,Annual saving,"2,000",55,"1,945",2.3
+Unseen years,47,FI,2023,Break-even tank capital,"2,000",55,"1,945",5.0
+Unseen years,47,FI,2024,Annual saving,"2,000",55,"1,945",4.4
+Unseen years,47,FI,2024,Break-even tank capital,"2,000",55,"1,945",9.7
+Unseen years,47,FR,All test years,Annual saving,"4,000",108,"3,892",2.2
+Unseen years,47,FR,All test years,Break-even tank capital,"4,000",108,"3,892",4.1
+Unseen years,47,FR,Without 2022,Annual saving,"4,000",108,"3,892",2.2
+Unseen years,47,FR,Without 2022,Break-even tank capital,"4,000",108,"3,892",4.1
+Unseen years,47,FR,2023,Annual saving,"2,000",54,"1,946",1.7
+Unseen years,47,FR,2023,Break-even tank capital,"2,000",54,"1,946",2.9
+Unseen years,47,FR,2024,Annual saving,"2,000",54,"1,946",2.8
+Unseen years,47,FR,2024,Break-even tank capital,"2,000",54,"1,946",6.1
+Unseen years,47,NL,All test years,Annual saving,"4,000",106,"3,894",3.5
+Unseen years,47,NL,All test years,Break-even tank capital,"4,000",106,"3,894",6.3
+Unseen years,47,NL,Without 2022,Annual saving,"4,000",106,"3,894",3.5
+Unseen years,47,NL,Without 2022,Break-even tank capital,"4,000",106,"3,894",6.3
+Unseen years,47,NL,2023,Annual saving,"2,000",53,"1,947",2.9
+Unseen years,47,NL,2023,Break-even tank capital,"2,000",53,"1,947",5.0
+Unseen years,47,NL,2024,Annual saving,"2,000",53,"1,947",4.3
+Unseen years,47,NL,2024,Break-even tank capital,"2,000",53,"1,947",8.0
+Unseen years,47,SE4,All test years,Annual saving,"4,000",112,"3,888",4.0
+Unseen years,47,SE4,All test years,Break-even tank capital,"4,000",112,"3,888",8.4
+Unseen years,47,SE4,Without 2022,Annual saving,"4,000",112,"3,888",4.0
+Unseen years,47,SE4,Without 2022,Break-even tank capital,"4,000",112,"3,888",8.4
+Unseen years,47,SE4,2023,Annual saving,"2,000",56,"1,944",2.6
+Unseen years,47,SE4,2023,Break-even tank capital,"2,000",56,"1,944",5.2
+Unseen years,47,SE4,2024,Annual saving,"2,000",56,"1,944",6.7
+Unseen years,47,SE4,2024,Break-even tank capital,"2,000",56,"1,944",14.0

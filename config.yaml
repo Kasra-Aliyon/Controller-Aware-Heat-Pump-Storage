@@ -1,0 +1,24 @@
+study: P01
+python: 3.12.11
+years: [2019, 2020, 2021, 2022, 2023, 2024]
+zones: [FI, DE-LU, FR, NL, DK1, SE4]
+plant_count: 2000
+sample_seed: 20261207
+validation_seed: 20261212
+validation_fraction: 0.15
+fit_seeds: [11, 23, 47]
+analysis_seed: 11
+clock: {hour: 13, timezone: Europe/Brussels, physical_carry_over: true}
+planning: {inventory_levels: 81, terminal_nominal_empty: true}
+tank: {layers: 128, base_substeps_per_hour: 24}
+cycle: {fluid: 'R1233zd(E)', ihx_effectiveness: 0.6, role: relative_lift_correction}
+base: {D: 1.0, r: 1.5, h: 1.4, T: 120, S: 60, b: 0, f: 0.30, alpha: 0.000001, u: 1}
+economics: {hp_EUR_kW: 300, tank_USD_m3: 1250, EUR_per_USD: 0.90, discount: 0.05, years: 40}
+network: {inputs: 11, hidden: [32, 32], parameters: 2098, epochs: 100, patience: 10, batch: 256, learning_rate: 0.001}
+shapley: {background_rows: 64, background_seed: 20261211, economic_coalitions: 2048}
+resources: {cpu_hours_per_reconstruction_stage: 20, original_S4_authorized_cpu_hours: 25, free_GiB_reserve: 10}
+method_fingerprints:
+  protocol_v2: 1543005e5e9baa32af8d09c3c406e16bb5d8630c57c70b12c749d397884de1ee
+  addendum_1: fe9fd8e376648f5541c584f67115b86b027ab7ce24da8a8c0ee824bac82a3e30
+  addendum_2: 41601a8b64072def1de8212a29b96e71e6abc5f4ec4cb37b2af97a91119d7311
+active_manuscript_sha256: c59d5e2980f8adaa0b7eb03d9f7b5578349cc7820164ae7b8d2b2b5fc4449d0c

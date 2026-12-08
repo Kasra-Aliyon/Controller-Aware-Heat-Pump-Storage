@@ -1,0 +1,45 @@
+Period,Rank,Input,Mean absolute attribution (EUR/year),Annual observations
+2023,1,"Heat demand, D","52,103",54
+2023,2,"Capacity ratio, r","13,818",54
+2023,3,"Part-load shape, b","11,819",54
+2023,4,"Source temperature, S","11,522",54
+2023,5,Mean price,"10,157",54
+2023,6,"Supply temperature, T","9,258",54
+2023,7,Daily price spread,"6,585",54
+2023,8,"Storage hours, h","6,213",54
+2023,9,"Minimum load, f","4,349",54
+2023,10,"Mixing diffusivity, α","3,182",54
+2023,11,"Wall-loss multiplier, u","1,010",54
+2024,1,"Heat demand, D","50,074",54
+2024,2,Mean price,"21,460",54
+2024,3,"Capacity ratio, r","12,709",54
+2024,4,"Source temperature, S","11,014",54
+2024,5,"Part-load shape, b","10,621",54
+2024,6,Daily price spread,"9,915",54
+2024,7,"Supply temperature, T","8,837",54
+2024,8,"Storage hours, h","7,371",54
+2024,9,"Minimum load, f","4,802",54
+2024,10,"Mixing diffusivity, α","3,105",54
+2024,11,"Wall-loss multiplier, u",940,54
+2023–2024,1,"Heat demand, D","51,089",108
+2023–2024,2,Mean price,"15,808",108
+2023–2024,3,"Capacity ratio, r","13,264",108
+2023–2024,4,"Source temperature, S","11,268",108
+2023–2024,5,"Part-load shape, b","11,220",108
+2023–2024,6,"Supply temperature, T","9,047",108
+2023–2024,7,Daily price spread,"8,250",108
+2023–2024,8,"Storage hours, h","6,792",108
+2023–2024,9,"Minimum load, f","4,575",108
+2023–2024,10,"Mixing diffusivity, α","3,143",108
+2023–2024,11,"Wall-loss multiplier, u",975,108
+Without 2022,1,"Heat demand, D","51,089",108
+Without 2022,2,Mean price,"15,808",108
+Without 2022,3,"Capacity ratio, r","13,264",108
+Without 2022,4,"Source temperature, S","11,268",108
+Without 2022,5,"Part-load shape, b","11,220",108
+Without 2022,6,"Supply temperature, T","9,047",108
+Without 2022,7,Daily price spread,"8,250",108
+Without 2022,8,"Storage hours, h","6,792",108
+Without 2022,9,"Minimum load, f","4,575",108
+Without 2022,10,"Mixing diffusivity, α","3,143",108
+Without 2022,11,"Wall-loss multiplier, u",975,108
